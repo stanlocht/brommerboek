@@ -82,7 +82,7 @@ describe("classifyQueryError", () => {
       apiError("POST", "/api/v1/users/signup", 400),
       apiError("PATCH", "/api/v1/users/me/password", 400),
       // Deliberate 503 while e-mail sending is unconfigured.
-      apiError("POST", "/api/v1/password-recovery/paul@octana.nl", 503),
+      apiError("POST", "/api/v1/password-recovery/rider@example.com", 503),
     ]
     for (const error of handled) {
       expect(classify(error).kind).toBe("ignore")
@@ -113,7 +113,7 @@ describe("classifyQueryError", () => {
 
   it("keeps email addresses out of the reported context", () => {
     const decision = classify(
-      apiError("POST", "/api/v1/password-recovery/paul@octana.nl", 500),
+      apiError("POST", "/api/v1/password-recovery/rider@example.com", 500),
     )
     expect(decision).toEqual({
       kind: "report",
@@ -137,10 +137,10 @@ describe("maskPath", () => {
   })
 
   it("masks both plain and percent-encoded addresses", () => {
-    expect(maskPath("/api/v1/password-recovery/paul@octana.nl", ORIGIN)).toBe(
+    expect(maskPath("/api/v1/password-recovery/rider@example.com", ORIGIN)).toBe(
       "/api/v1/password-recovery/:email",
     )
-    expect(maskPath("/api/v1/password-recovery/paul%40octana.nl", ORIGIN)).toBe(
+    expect(maskPath("/api/v1/password-recovery/rider%40example.com", ORIGIN)).toBe(
       "/api/v1/password-recovery/:email",
     )
   })
