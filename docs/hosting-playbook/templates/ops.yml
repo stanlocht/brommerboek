@@ -204,8 +204,9 @@ jobs:
                 ;;
 
               db-stats)
-                set -a; . ./.env; set +a
-                Q() { $DC exec -T db psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -c "$1"; }
+                # Never source .env here (see decommission): use the db
+                # container's own POSTGRES_* environment.
+                Q() { $DC exec -T db sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -c "$0"' "$1"; }
                 say "database size"
                 Q "SELECT pg_size_pretty(pg_database_size(current_database()));"
                 say "connections by state"
@@ -382,8 +383,10 @@ jobs:
                 FINAL="/home/deploy/backups/final-$(date +%Y%m%d-%H%M%S)"
                 mkdir -p "$FINAL"
                 say "final backup into $FINAL"
-                set -a; . ./.env; set +a
-                $DC exec -T db pg_dump -U "$POSTGRES_USER" "$POSTGRES_DB" | gzip > "$FINAL/db.sql.gz"
+                # Credentials come from the db container's own environment:
+                # sourcing .env as shell breaks on unquoted values and echoes
+                # them into the (public) run log.
+                $DC exec -T db sh -c 'pg_dump -U "$POSTGRES_USER" "$POSTGRES_DB"' | gzip > "$FINAL/db.sql.gz"
                 tar czf "$FINAL/media.tar.gz" -C ~/brommerboek media
                 cp .env "$FINAL/env" && chmod 600 "$FINAL/env"
                 gunzip -t "$FINAL/db.sql.gz"
