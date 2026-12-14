@@ -376,8 +376,20 @@ jobs:
                 # can't be rebuilt: final backup first, production volumes
                 # (pgdata, caddy certs) and ~/brommerboek/media stay on disk,
                 # so `$DC up -d` brings the old stack straight back.
-                say "final backup (pg_dump + media -> rclone)"
-                ./backup.sh
+                # Not ./backup.sh: its rclone remote was never configured
+                # (found 2026-12-14), which would abort the whole action. The
+                # final copy stays on the box; off-box is best effort.
+                FINAL="/home/deploy/backups/final-$(date +%Y%m%d-%H%M%S)"
+                mkdir -p "$FINAL"
+                say "final backup into $FINAL"
+                set -a; . ./.env; set +a
+                $DC exec -T db pg_dump -U "$POSTGRES_USER" "$POSTGRES_DB" | gzip > "$FINAL/db.sql.gz"
+                tar czf "$FINAL/media.tar.gz" -C ~/brommerboek media
+                cp .env "$FINAL/env" && chmod 600 "$FINAL/env"
+                gunzip -t "$FINAL/db.sql.gz"
+                ls -la "$FINAL"
+                rclone copy "$FINAL" "remote:brommerboek-backups/$(basename "$FINAL")" \
+                  || echo "::warning::no off-box copy (rclone remote not configured) — final backup is only on the box"
                 say "tearing down every PR preview stack (throwaway dbs)"
                 for d in previews/pr-*; do
                   [ -d "$d" ] || continue
