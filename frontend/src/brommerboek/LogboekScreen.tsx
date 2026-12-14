@@ -4,6 +4,7 @@ import { type ReactNode, useMemo } from "react"
 import { fetchLegTracks, fetchStats, fetchStops } from "./api"
 import { haversine, legKm } from "./geo"
 import { CubIcon } from "./icons"
+import { STATIC } from "./staticMode"
 import { buildTempChart, TEMP_CHART_PAD, type TempChart } from "./tempChart"
 import { C, dateLabelNL, FONT_MONO, FONT_SERIF, kmLabel } from "./theme"
 import { EMPTY_STATS } from "./trip"
@@ -435,7 +436,7 @@ export default function LogboekScreen() {
                 marginTop: 2,
               }}
             >
-              Tot nu toe
+              {STATIC ? "De hele reis" : "Tot nu toe"}
             </div>
             <div style={{ marginTop: 8, opacity: 0.9 }}>
               <CubIcon width={72} height={46} />
@@ -513,7 +514,9 @@ export default function LogboekScreen() {
                     marginTop: 4,
                   }}
                 >
-                  waarvan {kmLabel(liveKm)} km onderweg · live
+                  {/* Archive: the tracker's ride after the last stop (home). */}
+                  waarvan {kmLabel(liveKm)} km{" "}
+                  {STATIC ? "na de laatste stop" : "onderweg · live"}
                 </div>
               )}
             </div>

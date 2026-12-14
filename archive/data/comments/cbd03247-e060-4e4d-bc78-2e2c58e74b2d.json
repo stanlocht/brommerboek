@@ -1,0 +1,19 @@
+{
+ "data": [
+  {
+   "id": "03d7b9e1-4a15-473b-a886-d1d0c59e9555",
+   "stop_id": "cbd03247-e060-4e4d-bc78-2e2c58e74b2d",
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "author_name": "Martijn",
+   "is_mine": false,
+   "body": "Ja leuk hè, thuiskomen. Was vast heel leuk met je broer en Vicky.",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-29T19:22:58.682079Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 1
+}

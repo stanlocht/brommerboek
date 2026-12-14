@@ -21,6 +21,7 @@ import {
 import { isVideoFile } from "./imagePrep"
 import Lightbox from "./Lightbox"
 import LoginPrompt from "./LoginPrompt"
+import { STATIC } from "./staticMode"
 import { C, dateLabelNL, FONT_MONO } from "./theme"
 
 // Mirrors of the backend caps (COMMENT_PHOTO_MAX_BYTES /
@@ -214,6 +215,8 @@ export default function StopReactions({ stopId }: StopReactionsProps) {
         <button
           type="button"
           onClick={onHonk}
+          // Archive: the tally stays, honking is over.
+          disabled={STATIC}
           aria-pressed={honked}
           style={{
             display: "inline-flex",
@@ -226,17 +229,17 @@ export default function StopReactions({ stopId }: StopReactionsProps) {
             color: honked ? C.cream : C.ink,
             fontFamily: FONT_MONO,
             fontSize: 13,
-            cursor: "pointer",
+            cursor: STATIC ? "default" : "pointer",
             boxShadow: "0 2px 5px rgba(0,0,0,.15)",
           }}
         >
           <span aria-hidden style={{ fontSize: 16 }}>
             📯
           </span>
-          <span>{honked ? "getoeterd" : "toeter!"}</span>
+          <span>{STATIC ? "toeters" : honked ? "getoeterd" : "toeter!"}</span>
           <span style={{ opacity: 0.75 }}>· {honkCount}</span>
         </button>
-        {!isLoggedIn() && (
+        {!STATIC && !isLoggedIn() && (
           <span
             style={{
               fontFamily: FONT_MONO,
@@ -363,146 +366,150 @@ export default function StopReactions({ stopId }: StopReactionsProps) {
         Reacties {commentsQ.data ? `· ${commentsQ.data.count}` : ""}
       </div>
 
-      <form
-        onSubmit={submitComment}
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          gap: 8,
-          marginBottom: 14,
-        }}
-      >
-        <textarea
-          value={draft}
-          onChange={(e) => setDraft(e.target.value)}
-          placeholder={
-            isLoggedIn() ? "schrijf iets…" : "log in om een reactie te plaatsen"
-          }
-          rows={3}
-          maxLength={2000}
+      {!STATIC && (
+        <form
+          onSubmit={submitComment}
           style={{
-            fontFamily: FONT_MONO,
-            fontSize: 13,
-            padding: "8px 10px",
-            border: `1.5px solid ${C.border}`,
-            borderRadius: 6,
-            background: C.paperLight,
-            color: C.ink,
-            outline: "none",
-            resize: "vertical",
-            width: "100%",
-            boxSizing: "border-box",
+            display: "flex",
+            flexDirection: "column",
+            gap: 8,
+            marginBottom: 14,
           }}
-        />
-        {attachmentPreview && (
-          <div
-            style={{
-              display: "flex",
-              alignItems: "flex-start",
-              gap: 8,
-            }}
-          >
-            {attachmentIsVideo ? (
-              // biome-ignore lint/a11y/useMediaCaption: a preview of the file the user just picked
-              <video
-                src={attachmentPreview}
-                controls
-                playsInline
-                preload="metadata"
-                aria-label="gekozen video"
-                style={{
-                  maxWidth: 160,
-                  maxHeight: 120,
-                  borderRadius: 6,
-                  border: `1px solid ${C.borderSoft}`,
-                  background: "#000",
-                  display: "block",
-                }}
-              />
-            ) : (
-              <img
-                src={attachmentPreview}
-                alt="gekozen foto"
-                style={{
-                  maxWidth: 120,
-                  maxHeight: 120,
-                  borderRadius: 6,
-                  border: `1px solid ${C.borderSoft}`,
-                  display: "block",
-                }}
-              />
-            )}
-            <button
-              type="button"
-              onClick={() => setAttachment(null)}
-              aria-label={
-                attachmentIsVideo ? "video verwijderen" : "foto verwijderen"
-              }
-              style={{
-                fontFamily: FONT_MONO,
-                fontSize: 11,
-                color: C.red,
-                background: "transparent",
-                border: "none",
-                cursor: "pointer",
-                padding: 0,
-              }}
-            >
-              ✕ weg
-            </button>
-          </div>
-        )}
-        <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-          <input
-            ref={fileInputRef}
-            type="file"
-            accept="image/*,video/*"
-            style={{ display: "none" }}
-            onChange={(e) => {
-              pickAttachment(e.target.files)
-              // Allow re-picking the same file after removing it.
-              e.target.value = ""
-            }}
-          />
-          <button
-            type="button"
-            onClick={() => fileInputRef.current?.click()}
+        >
+          <textarea
+            value={draft}
+            onChange={(e) => setDraft(e.target.value)}
+            placeholder={
+              isLoggedIn()
+                ? "schrijf iets…"
+                : "log in om een reactie te plaatsen"
+            }
+            rows={3}
+            maxLength={2000}
             style={{
               fontFamily: FONT_MONO,
-              fontSize: 12,
-              padding: "6px 12px",
-              borderRadius: 18,
-              border: `1.5px solid ${C.ochre}`,
+              fontSize: 13,
+              padding: "8px 10px",
+              border: `1.5px solid ${C.border}`,
+              borderRadius: 6,
               background: C.paperLight,
               color: C.ink,
-              cursor: "pointer",
+              outline: "none",
+              resize: "vertical",
+              width: "100%",
+              boxSizing: "border-box",
             }}
-          >
-            📷 {attachment ? "iets anders kiezen" : "foto of video erbij"}
-          </button>
-          <button
-            type="submit"
-            disabled={(!draft.trim() && !attachment) || addComment.isPending}
-            style={{
-              marginLeft: "auto",
-              fontFamily: FONT_MONO,
-              fontSize: 12,
-              padding: "6px 14px",
-              borderRadius: 18,
-              border: `1.5px solid ${C.ochreDeep}`,
-              background: C.ochreDeep,
-              color: C.cream,
-              cursor: "pointer",
-              opacity:
-                (!draft.trim() && !attachment) || addComment.isPending
-                  ? 0.55
-                  : 1,
-            }}
-          >
-            {addComment.isPending ? "…" : "plaats"}
-          </button>
-        </div>
-      </form>
+          />
+          {attachmentPreview && (
+            <div
+              style={{
+                display: "flex",
+                alignItems: "flex-start",
+                gap: 8,
+              }}
+            >
+              {attachmentIsVideo ? (
+                // biome-ignore lint/a11y/useMediaCaption: a preview of the file the user just picked
+                <video
+                  src={attachmentPreview}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  aria-label="gekozen video"
+                  style={{
+                    maxWidth: 160,
+                    maxHeight: 120,
+                    borderRadius: 6,
+                    border: `1px solid ${C.borderSoft}`,
+                    background: "#000",
+                    display: "block",
+                  }}
+                />
+              ) : (
+                <img
+                  src={attachmentPreview}
+                  alt="gekozen foto"
+                  style={{
+                    maxWidth: 120,
+                    maxHeight: 120,
+                    borderRadius: 6,
+                    border: `1px solid ${C.borderSoft}`,
+                    display: "block",
+                  }}
+                />
+              )}
+              <button
+                type="button"
+                onClick={() => setAttachment(null)}
+                aria-label={
+                  attachmentIsVideo ? "video verwijderen" : "foto verwijderen"
+                }
+                style={{
+                  fontFamily: FONT_MONO,
+                  fontSize: 11,
+                  color: C.red,
+                  background: "transparent",
+                  border: "none",
+                  cursor: "pointer",
+                  padding: 0,
+                }}
+              >
+                ✕ weg
+              </button>
+            </div>
+          )}
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept="image/*,video/*"
+              style={{ display: "none" }}
+              onChange={(e) => {
+                pickAttachment(e.target.files)
+                // Allow re-picking the same file after removing it.
+                e.target.value = ""
+              }}
+            />
+            <button
+              type="button"
+              onClick={() => fileInputRef.current?.click()}
+              style={{
+                fontFamily: FONT_MONO,
+                fontSize: 12,
+                padding: "6px 12px",
+                borderRadius: 18,
+                border: `1.5px solid ${C.ochre}`,
+                background: C.paperLight,
+                color: C.ink,
+                cursor: "pointer",
+              }}
+            >
+              📷 {attachment ? "iets anders kiezen" : "foto of video erbij"}
+            </button>
+            <button
+              type="submit"
+              disabled={(!draft.trim() && !attachment) || addComment.isPending}
+              style={{
+                marginLeft: "auto",
+                fontFamily: FONT_MONO,
+                fontSize: 12,
+                padding: "6px 14px",
+                borderRadius: 18,
+                border: `1.5px solid ${C.ochreDeep}`,
+                background: C.ochreDeep,
+                color: C.cream,
+                cursor: "pointer",
+                opacity:
+                  (!draft.trim() && !attachment) || addComment.isPending
+                    ? 0.55
+                    : 1,
+              }}
+            >
+              {addComment.isPending ? "…" : "plaats"}
+            </button>
+          </div>
+        </form>
+      )}
 
       <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
         {(commentsQ.data?.data ?? []).map((c) => (
@@ -646,6 +653,7 @@ export default function StopReactions({ stopId }: StopReactionsProps) {
               <button
                 type="button"
                 onClick={() => onCommentHonk(c.id)}
+                disabled={STATIC}
                 aria-pressed={c.honked_by_me}
                 aria-label={
                   c.honked_by_me ? "toeter weghalen" : "toeter bij deze reactie"
@@ -683,7 +691,7 @@ export default function StopReactions({ stopId }: StopReactionsProps) {
               color: C.sepia,
             }}
           >
-            nog geen reacties — wees de eerste.
+            {STATIC ? "geen reacties." : "nog geen reacties — wees de eerste."}
           </div>
         )}
       </div>

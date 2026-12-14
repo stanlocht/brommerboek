@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "id": "d6524693-8504-4b5a-bf0e-f163a3f68837",
+   "stop_id": "52bf108f-a63a-477e-98be-4c7948b79691",
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "author_name": "Martijn",
+   "is_mine": false,
+   "body": "Je hebt m zelf scheef geduwd!",
+   "photo": "/media/52bf108f-a63a-477e-98be-4c7948b79691/comments/bf1061780ddd49f78bd190f446eecedd.jpg",
+   "photo_thumb": "/media/52bf108f-a63a-477e-98be-4c7948b79691/comments/thumb_bf1061780ddd49f78bd190f446eecedd.webp",
+   "media_kind": "image",
+   "created_at": "2026-09-23T17:27:18.690045Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "63e2f87d-54a0-43ab-ac89-1d8e179936de",
+   "stop_id": "52bf108f-a63a-477e-98be-4c7948b79691",
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "author_name": "Lotte",
+   "is_mine": false,
+   "body": "Teleurgesteld in Jelle",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-09-22T20:06:10.115731Z",
+   "honk_count": 2,
+   "honked_by_me": false
+  }
+ ],
+ "count": 2
+}

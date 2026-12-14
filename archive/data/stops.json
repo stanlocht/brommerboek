@@ -1,0 +1,1869 @@
+{
+ "data": [
+  {
+   "place": "Oudewater",
+   "country": "Nederland",
+   "flag": "🇳🇱",
+   "code": "NL",
+   "lat": 52.022606,
+   "lng": 4.8701303,
+   "date": "2026-06-27",
+   "title": "Oefenrondje",
+   "km": null,
+   "weather_temp": 24,
+   "weather_condition": "rain",
+   "type": "preparation",
+   "ferry": false,
+   "story": "Bleek beetje onweer te zijn",
+   "broke": null,
+   "fixed": null,
+   "id": "b9b36d3c-6eb1-450b-88a7-06fdfbdf394c",
+   "order_index": 0,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/b017ea5aabe045eaac774d30cfdaee05.jpg",
+     "thumb": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/thumb_b017ea5aabe045eaac774d30cfdaee05.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/c0bdb8ccee234a8e9c8488cd8a9947b4.jpg",
+     "thumb": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/thumb_c0bdb8ccee234a8e9c8488cd8a9947b4.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/8ba699c40f8b403bb241b6eee1f332b1.jpg",
+     "thumb": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/thumb_8ba699c40f8b403bb241b6eee1f332b1.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/5e70a5cf887042749cdf6e1ef15fbce6.jpg",
+     "thumb": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/thumb_5e70a5cf887042749cdf6e1ef15fbce6.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/64f4477a96cc4df3a22ce49c7f561e82.mov",
+     "thumb": null,
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/dc2cbed318b7483ca0a4e9fa7b7f8741.png",
+     "thumb": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/thumb_dc2cbed318b7483ca0a4e9fa7b7f8741.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/e26f4110d15e4efaba17693f6fd3bb15.jpg",
+     "thumb": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/thumb_e26f4110d15e4efaba17693f6fd3bb15.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/401d649ac1ba41e3a81163dfa3bc7c2e.jpg",
+     "thumb": "/media/b9b36d3c-6eb1-450b-88a7-06fdfbdf394c/thumb_401d649ac1ba41e3a81163dfa3bc7c2e.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 9,
+   "comment_count": 0
+  },
+  {
+   "place": "Amsterdam",
+   "country": "Nederland",
+   "flag": "🇳🇱",
+   "code": "NL",
+   "lat": 52.3730796,
+   "lng": 4.8924534,
+   "date": "2026-07-22",
+   "title": "Amsterdam",
+   "km": null,
+   "weather_temp": 18,
+   "weather_condition": "rain",
+   "type": "preparation",
+   "ferry": false,
+   "story": "Voorbereidingen!",
+   "broke": null,
+   "fixed": null,
+   "id": "d61c5bd9-8943-4a27-9544-fc80bc9d5c1c",
+   "order_index": 1,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/d61c5bd9-8943-4a27-9544-fc80bc9d5c1c/b15d468f95644e38bdc8a39d043908e7.jpg",
+     "thumb": "/media/d61c5bd9-8943-4a27-9544-fc80bc9d5c1c/thumb_b15d468f95644e38bdc8a39d043908e7.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/d61c5bd9-8943-4a27-9544-fc80bc9d5c1c/4ffb774b407f4754865140cd6c2f8c17.jpg",
+     "thumb": "/media/d61c5bd9-8943-4a27-9544-fc80bc9d5c1c/thumb_4ffb774b407f4754865140cd6c2f8c17.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 19,
+   "comment_count": 5
+  },
+  {
+   "place": "Monnikskapstraat",
+   "country": "Nederland",
+   "flag": "🇳🇱",
+   "code": "NL",
+   "lat": 52.3986581,
+   "lng": 4.9044039,
+   "date": "2026-07-27",
+   "title": "Monnikskapstraat",
+   "km": 15288,
+   "weather_temp": 19,
+   "weather_condition": "rain",
+   "type": "stop",
+   "ferry": false,
+   "story": "Van start!",
+   "broke": null,
+   "fixed": null,
+   "id": "fcad5b10-931a-4399-bf0e-5311a869d56f",
+   "order_index": 2,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/fcad5b10-931a-4399-bf0e-5311a869d56f/9edb1bf2ee56405ab254eb737c1bf813.jpg",
+     "thumb": "/media/fcad5b10-931a-4399-bf0e-5311a869d56f/thumb_9edb1bf2ee56405ab254eb737c1bf813.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/fcad5b10-931a-4399-bf0e-5311a869d56f/f7ac870f9c054e6bba9c5e86daf6e8e5.jpg",
+     "thumb": "/media/fcad5b10-931a-4399-bf0e-5311a869d56f/thumb_f7ac870f9c054e6bba9c5e86daf6e8e5.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/fcad5b10-931a-4399-bf0e-5311a869d56f/f1dd1804518243f0bd2bfa9d801f2fad.jpg",
+     "thumb": "/media/fcad5b10-931a-4399-bf0e-5311a869d56f/thumb_f1dd1804518243f0bd2bfa9d801f2fad.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 5,
+   "comment_count": 0
+  },
+  {
+   "place": "Blaak 8",
+   "country": "Nederland",
+   "flag": "🇳🇱",
+   "code": "NL",
+   "lat": 51.9190665,
+   "lng": 4.4896038,
+   "date": "2026-07-27",
+   "title": "Blaak 8",
+   "km": null,
+   "weather_temp": 20,
+   "weather_condition": "partly",
+   "type": "stop",
+   "ferry": false,
+   "story": "Toch nog even Rotterdam door crossen! We moesten natuurlijk bij de mensen die Jelle al die tijd verveeld had de Brommers laten zien 🙃",
+   "broke": null,
+   "fixed": null,
+   "id": "279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1",
+   "order_index": 3,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1/2451122e4f6048fc8bd5cb6cdc92c0f3.jpg",
+     "thumb": "/media/279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1/thumb_2451122e4f6048fc8bd5cb6cdc92c0f3.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "Tussen stop bij de oude collega's",
+     "kind": "image",
+     "url": "/media/279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1/838ba91c27b1423e83c77d76c01bee7e.jpg",
+     "thumb": "/media/279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1/thumb_838ba91c27b1423e83c77d76c01bee7e.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 12,
+   "comment_count": 2
+  },
+  {
+   "place": "Wortel-kolonie",
+   "country": "België",
+   "flag": "🇧🇪",
+   "code": "BE",
+   "lat": 51.3996937,
+   "lng": 4.8257137,
+   "date": "2026-07-28",
+   "title": "Wortel-kolonie",
+   "km": null,
+   "weather_temp": 20,
+   "weather_condition": "cloudy",
+   "type": "stop",
+   "ferry": false,
+   "story": "Op de bivak plaats overnacht in Wortel-kolonie. Vlak naast een oude en nog gebruikte gevangenis. We kregen de tip van een geinig lokaal mannetje om onze tenten iets verder weg van de bosjes te zetten. Hij had daar namelijk eerder veel last van ratten bij zn tent gehad. Spooky dus! 👻",
+   "broke": null,
+   "fixed": null,
+   "id": "acf281ab-2dc9-4f5c-bee1-3d8c208213f3",
+   "order_index": 4,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/acf281ab-2dc9-4f5c-bee1-3d8c208213f3/c4a43fcfba97475d85c75ca78006896c.jpg",
+     "thumb": "/media/acf281ab-2dc9-4f5c-bee1-3d8c208213f3/thumb_c4a43fcfba97475d85c75ca78006896c.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/acf281ab-2dc9-4f5c-bee1-3d8c208213f3/c7540e66f9c8413892a6c7c502236b9a.jpg",
+     "thumb": "/media/acf281ab-2dc9-4f5c-bee1-3d8c208213f3/thumb_c7540e66f9c8413892a6c7c502236b9a.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/acf281ab-2dc9-4f5c-bee1-3d8c208213f3/a9242c4b662f4a9d87b844a484bebd0d.jpg",
+     "thumb": "/media/acf281ab-2dc9-4f5c-bee1-3d8c208213f3/thumb_a9242c4b662f4a9d87b844a484bebd0d.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 17,
+   "comment_count": 4
+  },
+  {
+   "place": "Pont-à-Lesse",
+   "country": "België",
+   "flag": "🇧🇪",
+   "code": "BE",
+   "lat": 50.2255499,
+   "lng": 4.9038846,
+   "date": "2026-07-29",
+   "title": "Pont-à-Lesse",
+   "km": 15637,
+   "weather_temp": 30,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Prachtige rit langs de Maas door de Belgische Ardennen 💛\nTwee weken geleden klom ik hier nog op de rotsen met touw, dit keer zonder! En omdat we op een klimmers-camping stonden kwamen we natuurlijk een (klim)vriendin tegen 🙃\n\nxo Jelle",
+   "broke": null,
+   "fixed": null,
+   "id": "5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f",
+   "order_index": 5,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/5d378b3b697c4840b80c95472d4d32f5.jpg",
+     "thumb": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/thumb_5d378b3b697c4840b80c95472d4d32f5.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/2a80c9b853a24aaaa200336930622586.jpg",
+     "thumb": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/thumb_2a80c9b853a24aaaa200336930622586.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/75071aa1494f4135b305ed4e39009a90.jpg",
+     "thumb": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/thumb_75071aa1494f4135b305ed4e39009a90.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 15,
+   "comment_count": 4
+  },
+  {
+   "place": "Épernay",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 49.042561,
+   "lng": 3.9528655,
+   "date": "2026-07-30",
+   "title": "Épernay",
+   "km": 15830,
+   "weather_temp": 24,
+   "weather_condition": "storm",
+   "type": "stop",
+   "ferry": false,
+   "story": "Gisteren de langste dag toch nu toe: 193 km!! Ook nog heel even de Notre Dam van Riems bezocht met heel veel prachtige glas in lood ramen. \n\nNa aankomst op de camping heeft Stan zelfs nog even een rondje gerend door Épernay en ben ik één van m'n boeken gaan lezen om wat gewicht achter te kunnen laten. \n\nDeze ochtend helaas de eerste regen van de reis :( jammer voor ons, geweldig voor de wijn oogst hier in champagne (en de bossen). Laten we hopen dat alle tassen waterdicht zijn... \n\nxo Jelle",
+   "broke": null,
+   "fixed": null,
+   "id": "573a99ee-f825-4e1d-8022-94d44c0ff32a",
+   "order_index": 6,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/923e649d522b4ceebb0792e445edd5d3.jpg",
+     "thumb": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/thumb_923e649d522b4ceebb0792e445edd5d3.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/1a6bc6b8646344e1b62c4dfc9a7bda90.jpg",
+     "thumb": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/thumb_1a6bc6b8646344e1b62c4dfc9a7bda90.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/b542c907f89341cdb10a021e1b2a0073.jpg",
+     "thumb": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/thumb_b542c907f89341cdb10a021e1b2a0073.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/36b0cfb1aebb441ab9ba8e2d4a421941.jpg",
+     "thumb": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/thumb_36b0cfb1aebb441ab9ba8e2d4a421941.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/73a2d1dc51b445e783353acabe1e5a31.jpg",
+     "thumb": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/thumb_73a2d1dc51b445e783353acabe1e5a31.webp",
+     "cover": true
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/825aee7681e242dfa22d24e654ef4855.jpg",
+     "thumb": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/thumb_825aee7681e242dfa22d24e654ef4855.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/7001c6665dbb45868dac778c79b16115.jpg",
+     "thumb": "/media/573a99ee-f825-4e1d-8022-94d44c0ff32a/thumb_7001c6665dbb45868dac778c79b16115.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 7,
+   "comment_count": 1
+  },
+  {
+   "place": "Sézanne",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 48.7240897,
+   "lng": 3.7223381,
+   "date": "2026-07-30",
+   "title": "Sézanne",
+   "km": null,
+   "weather_temp": 24,
+   "weather_condition": "storm",
+   "type": "repair",
+   "ferry": false,
+   "story": "Eerste reperatie. Los getrild of niet goed aangedraaid, wie zal het zeggen 🙃",
+   "broke": "Voetsteun en kettingkast",
+   "fixed": "Nieuwe boutjes",
+   "id": "3271a6d0-676f-449b-8934-3d050225ac05",
+   "order_index": 7,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/3271a6d0-676f-449b-8934-3d050225ac05/67d09fb41e734efda2b98fe2224af21d.jpg",
+     "thumb": "/media/3271a6d0-676f-449b-8934-3d050225ac05/thumb_67d09fb41e734efda2b98fe2224af21d.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/3271a6d0-676f-449b-8934-3d050225ac05/f656b02e007a489e82fcffb81d931708.jpg",
+     "thumb": "/media/3271a6d0-676f-449b-8934-3d050225ac05/thumb_f656b02e007a489e82fcffb81d931708.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 8,
+   "comment_count": 2
+  },
+  {
+   "place": "Soucy",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 48.2495,
+   "lng": 3.32333,
+   "date": "2026-07-30",
+   "title": "Soucy",
+   "km": null,
+   "weather_temp": 25,
+   "weather_condition": "sunny",
+   "type": "repair",
+   "ferry": false,
+   "story": "Lekke band!",
+   "broke": "Brommer begon te wiebelen",
+   "fixed": "Binnenband vervangen",
+   "id": "209f3841-fa8d-48e5-acae-c451c6149e72",
+   "order_index": 8,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/209f3841-fa8d-48e5-acae-c451c6149e72/3b6851aae1ed44a5bf6b2b981669b546.jpg",
+     "thumb": "/media/209f3841-fa8d-48e5-acae-c451c6149e72/thumb_3b6851aae1ed44a5bf6b2b981669b546.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/209f3841-fa8d-48e5-acae-c451c6149e72/b01834c2ea4942acbad561746b665942.jpg",
+     "thumb": "/media/209f3841-fa8d-48e5-acae-c451c6149e72/thumb_b01834c2ea4942acbad561746b665942.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/209f3841-fa8d-48e5-acae-c451c6149e72/665fa4d4c3aa490998d6ca3020bd2e31.jpg",
+     "thumb": "/media/209f3841-fa8d-48e5-acae-c451c6149e72/thumb_665fa4d4c3aa490998d6ca3020bd2e31.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 15,
+   "comment_count": 3
+  },
+  {
+   "place": "Sens",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 48.1978559,
+   "lng": 3.282606,
+   "date": "2026-07-31",
+   "title": "Sens",
+   "km": null,
+   "weather_temp": 23,
+   "weather_condition": "rain",
+   "type": "stop",
+   "ferry": false,
+   "story": "Eerste hotel van de reis! Laat aangekomen en vroeg weer weg. Nog heel even de nieuwe (snellere) oplader installeren.",
+   "broke": null,
+   "fixed": null,
+   "id": "30499203-1d49-4d5a-bef4-8e79d4e9d0f3",
+   "order_index": 9,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/30499203-1d49-4d5a-bef4-8e79d4e9d0f3/6e11b0d074794dafae5a54990fb45ae0.jpg",
+     "thumb": "/media/30499203-1d49-4d5a-bef4-8e79d4e9d0f3/thumb_6e11b0d074794dafae5a54990fb45ae0.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/30499203-1d49-4d5a-bef4-8e79d4e9d0f3/1488c31866d4451190b7272022d2e805.jpg",
+     "thumb": "/media/30499203-1d49-4d5a-bef4-8e79d4e9d0f3/thumb_1488c31866d4451190b7272022d2e805.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 8,
+   "comment_count": 0
+  },
+  {
+   "place": "Malleteix",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 46.0366302,
+   "lng": 2.2844026,
+   "date": "2026-08-01",
+   "title": "Malleteix",
+   "km": 16259,
+   "weather_temp": 22,
+   "weather_condition": "cloudy",
+   "type": "stop",
+   "ferry": false,
+   "story": "Hele fijne camping met lieve mensen. Gemeenschappeljke keuken, een beetje hippie en goeie vibe!\n\nHelaas mochten we niet zwemmen in het meertje.\n\nGoed nieuws, door het hotel en vroege start hebben we de langste dag tot nu gehaald: 300km!!",
+   "broke": null,
+   "fixed": null,
+   "id": "8e1b6c7c-ef40-4381-ac0d-f0fa6e12007c",
+   "order_index": 10,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8e1b6c7c-ef40-4381-ac0d-f0fa6e12007c/324ab478cb6d416a9e619257b72cee74.jpg",
+     "thumb": "/media/8e1b6c7c-ef40-4381-ac0d-f0fa6e12007c/thumb_324ab478cb6d416a9e619257b72cee74.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8e1b6c7c-ef40-4381-ac0d-f0fa6e12007c/d2d32d964ebc4f4ab065ed96c5fe93e4.jpg",
+     "thumb": "/media/8e1b6c7c-ef40-4381-ac0d-f0fa6e12007c/thumb_d2d32d964ebc4f4ab065ed96c5fe93e4.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8e1b6c7c-ef40-4381-ac0d-f0fa6e12007c/97855b8b36a04a88a731289dbee7abe4.jpg",
+     "thumb": "/media/8e1b6c7c-ef40-4381-ac0d-f0fa6e12007c/thumb_97855b8b36a04a88a731289dbee7abe4.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 15,
+   "comment_count": 3
+  },
+  {
+   "place": "Pont de Pellachal",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 45.4069573,
+   "lng": 2.2825085,
+   "date": "2026-08-01",
+   "title": "Pont de Pellachal",
+   "km": null,
+   "weather_temp": 22,
+   "weather_condition": "partly",
+   "type": "stop",
+   "ferry": false,
+   "story": "Vijf jaar geleden met de wielren fiets in 8 dagen naar Le Cros met Daan, dit jaar in 7 dagen met brommer samen met Stan.\n\nLaatste stukje exact dezelfde route langs dit prachtige meer!",
+   "broke": null,
+   "fixed": null,
+   "id": "20044172-bf0a-48e8-9c72-1f476ccc59c7",
+   "order_index": 11,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/20044172-bf0a-48e8-9c72-1f476ccc59c7/f2da348efddd40bd951245879204ac24.jpg",
+     "thumb": "/media/20044172-bf0a-48e8-9c72-1f476ccc59c7/thumb_f2da348efddd40bd951245879204ac24.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/20044172-bf0a-48e8-9c72-1f476ccc59c7/49dea34fe87a4df6888f57c56d0ae960.jpg",
+     "thumb": "/media/20044172-bf0a-48e8-9c72-1f476ccc59c7/thumb_49dea34fe87a4df6888f57c56d0ae960.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/20044172-bf0a-48e8-9c72-1f476ccc59c7/e4b3a1ee505b45e7a2576f6a1c090338.jpg",
+     "thumb": "/media/20044172-bf0a-48e8-9c72-1f476ccc59c7/thumb_e4b3a1ee505b45e7a2576f6a1c090338.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 14,
+   "comment_count": 1
+  },
+  {
+   "place": "Le Cros",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 44.1825008,
+   "lng": 2.0677134,
+   "date": "2026-08-05",
+   "title": "Le Cros",
+   "km": null,
+   "weather_temp": 34,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Poeh pooeh poeh. Na flink wat dag lange dagen gemaakt te hebben waren onze billetjes toe aan wat welverdiende rust. Parfait, want we waren net aangekomen bij ons eerste officiële doel: het vakantiehuis van Fien en Jake in Le Cross, waar we een paar dagen konden vertoeven met Ines, Vincent, Edin, Tom, Prof. Dr. Hannah Arendt en natuurlijk Fien en Jake zelf. \n\nIn de drie dagen dat we er waren hebben we talloze potjes zwembadminton gespeeld, beetje gepingpongd, verjaardag van de toekomstig burgemeester Fien gevierd en vooral ook lekker veel gegeten en gekletst. We hebben ook een projectje tot ons genomen; het zwembadhuisje was toe aan een geïsoleerde deur dus we konden even lekker zagen en timmeren. \n\nVoor de brommertjes was het ook een fijne stop, want die hebben we met een grote beurt heerlijk in de watten gelegd. Verse olie, ketting gespannen en gesmeerd, carburateurtjes nagelopen en afgesteld, en onze bagagebevestigingen wat verstevigd, dat viel namelijk langzaam uit elkaar. \n\nVeel dank aan onze gastvrouw, -heer en -hond voor het warme ontvangst en aan de rest voor de gezelligheid! We kunnen weer door met nieuwe energie! Next up: Toulouse!! 🛵🛵🛵\n\nPS: we hadden ook nog een schrikmomentje zoals op de foto’s te zien: een bosbrand brak aan de overkant van de vallei uit tijdens Fien’s verjaardagsfeestje. Met al de bosbranden in de regio nog vers in het geheugen gingen de alarmbelletjes wel even af en hebben we de voorbereidingen van de evacuatie procedure klaargezet. Gelukkig waren de franse brandweerlieden er als de kippen bij en begon het ook nog eens te regen (voor het eerst in twee maanden). Dus all goooooooood, met de schrik er vanaf gekomen",
+   "broke": null,
+   "fixed": null,
+   "id": "e321e062-8b69-4294-acae-59e820675ef2",
+   "order_index": 12,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/eb1afe26113140649ab62241a58b1bfc.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_eb1afe26113140649ab62241a58b1bfc.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/d48b1f05bdb44dab9d1ff019a5414bbb.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_d48b1f05bdb44dab9d1ff019a5414bbb.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/58b42f0194e64b7bbc0b8828813d872e.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_58b42f0194e64b7bbc0b8828813d872e.webp",
+     "cover": true
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/3da20101c758454ca3aa64080eeb15be.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_3da20101c758454ca3aa64080eeb15be.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/1090093ea69045f3bb10d69da1e740b7.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_1090093ea69045f3bb10d69da1e740b7.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/4c75ae44dcc34d7db4b17259c0a44f31.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_4c75ae44dcc34d7db4b17259c0a44f31.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/e62047ee440a4c25948f33e833717749.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_e62047ee440a4c25948f33e833717749.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/0e0a6d4ea56b4cf4b50a84f014580ad0.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_0e0a6d4ea56b4cf4b50a84f014580ad0.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/e6b77db12dba4e27aea925831d17bcf2.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_e6b77db12dba4e27aea925831d17bcf2.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/51de255ceb834b2d8909e7312cf30903.jpg",
+     "thumb": "/media/e321e062-8b69-4294-acae-59e820675ef2/thumb_51de255ceb834b2d8909e7312cf30903.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/7366cc826b144d218a252e4ff3a3b609.mov",
+     "thumb": null,
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/e321e062-8b69-4294-acae-59e820675ef2/ecf10e61914a441fbdb0f666402be495.mov",
+     "thumb": null,
+     "cover": false
+    }
+   ],
+   "honk_count": 20,
+   "comment_count": 3
+  },
+  {
+   "place": "Toulouse",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 43.6044638,
+   "lng": 1.4442433,
+   "date": "2026-08-06",
+   "title": "Toulouse",
+   "km": null,
+   "weather_temp": 31,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Korte tussenstop in Toulouse. We hebben hier een hosteltje gepakt waar een jongen onder mn bed een dekenfort had gemaakt. Helaas had het fort om het half uur in de nacht wat aanpassingen nodig, wat de nachtrust iets wat belemmerde. Wel een leuke stad!",
+   "broke": null,
+   "fixed": null,
+   "id": "744c76c6-43ea-495b-8ae9-e3b7c4f20fec",
+   "order_index": 13,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/744c76c6-43ea-495b-8ae9-e3b7c4f20fec/03ce47b6acb949a6bf77278f147d7fac.jpg",
+     "thumb": "/media/744c76c6-43ea-495b-8ae9-e3b7c4f20fec/thumb_03ce47b6acb949a6bf77278f147d7fac.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 6,
+   "comment_count": 1
+  },
+  {
+   "place": "Cauterets",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 42.8893451,
+   "lng": -0.114546,
+   "date": "2026-08-10",
+   "title": "Cauterets",
+   "km": null,
+   "weather_temp": 21,
+   "weather_condition": "wind",
+   "type": "stop",
+   "ferry": false,
+   "story": "Hoogtepunt (letterlijk)! Tentjes in de rugzak gedaan en drie dagen gehiket in de Pyreneeën. Van ezels tot gieren veel mooie flora en fauna gezien. De beentjes voelden het wel, maar de uitzichten waren het waard. \n\nDe tenten kregen het de eerste nacht flink te verduren door harde windstoten, maar alles is heel gebleven gelukkig. \n\nOok veel leuke wandelaars ontmoet in de refuges en veel plezier gehad met Jochem, Paul en Vangjel met wie we de tocht waren aangegaan. \n\nSmaakt naar meer!",
+   "broke": null,
+   "fixed": null,
+   "id": "8582afe0-8401-46b3-8afd-9778230ab709",
+   "order_index": 14,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8582afe0-8401-46b3-8afd-9778230ab709/b64eb4dba58c4874951a38d2ed73650b.jpg",
+     "thumb": "/media/8582afe0-8401-46b3-8afd-9778230ab709/thumb_b64eb4dba58c4874951a38d2ed73650b.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8582afe0-8401-46b3-8afd-9778230ab709/2b874dd95b584e3b9192c43106e8c24b.jpg",
+     "thumb": "/media/8582afe0-8401-46b3-8afd-9778230ab709/thumb_2b874dd95b584e3b9192c43106e8c24b.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8582afe0-8401-46b3-8afd-9778230ab709/be963332f9244036a32901566ab848fe.jpg",
+     "thumb": "/media/8582afe0-8401-46b3-8afd-9778230ab709/thumb_be963332f9244036a32901566ab848fe.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8582afe0-8401-46b3-8afd-9778230ab709/7e6c2c73b47243ff96028b0ef54f0f28.jpg",
+     "thumb": "/media/8582afe0-8401-46b3-8afd-9778230ab709/thumb_7e6c2c73b47243ff96028b0ef54f0f28.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/8582afe0-8401-46b3-8afd-9778230ab709/9b07514496424782b2c6981484df5495.jpg",
+     "thumb": "/media/8582afe0-8401-46b3-8afd-9778230ab709/thumb_9b07514496424782b2c6981484df5495.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 7,
+   "comment_count": 3
+  },
+  {
+   "place": "Orthez",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 43.4874963,
+   "lng": -0.7738363,
+   "date": "2026-08-11",
+   "title": "Orthez",
+   "km": null,
+   "weather_temp": 26,
+   "weather_condition": "sunny",
+   "type": "repair",
+   "ferry": false,
+   "story": "Whoops! Nog een keer de achterband van Jelle lek! Velg lint bleek niet goed te zitten. Gelukkig gebeurde het precies bij een bandenwinkel, die ons een rolletje velg lint konden uitdelen. Voor de rest hadden deze franse pro’s niet echt interesse in onze reparatie. Gelukkig zijn we er zelf inmiddels wel handig in geworden!",
+   "broke": "Velglint",
+   "fixed": "Laatste reserve band er in gezet",
+   "id": "356c5b29-1351-4345-bc3d-72aea37dbf5d",
+   "order_index": 15,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/356c5b29-1351-4345-bc3d-72aea37dbf5d/4e44fb217ac94875b8e512e5680eb965.jpg",
+     "thumb": "/media/356c5b29-1351-4345-bc3d-72aea37dbf5d/thumb_4e44fb217ac94875b8e512e5680eb965.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/356c5b29-1351-4345-bc3d-72aea37dbf5d/5a3d53d4f89942ec993089d0a182bab1.jpg",
+     "thumb": "/media/356c5b29-1351-4345-bc3d-72aea37dbf5d/thumb_5a3d53d4f89942ec993089d0a182bab1.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 6,
+   "comment_count": 0
+  },
+  {
+   "place": "Biarritz",
+   "country": "Frankrijk",
+   "flag": "🇫🇷",
+   "code": "FR",
+   "lat": 43.4832523,
+   "lng": -1.5592776,
+   "date": "2026-08-11",
+   "title": "Biarritz",
+   "km": null,
+   "weather_temp": 27,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "In Biarritz gingen we tevergeefs op zoek naar  nieuwe reserve binnenbanden. We kwamen wel bij een heel leuke vintage brommer/motorwinkel waar de meneer van de winkel erg geïnteresseerd was in onze brommertjes en ook trots zijn mooiste bezittingen liet zien: twee hele zeldzame Oost Duitse brommertjes, met van aluminium gegoten voetplaten, POHHHHH!\nWat ook opviel in deze interactie is dat ik vloeiend frans spreek als het brommers betreft. Nu de rest van de onderwerpen nog… of eigenlijk niet, want we zijn bijna in España 🇪🇸🇪🇸🇪🇸 \n\nP.S. banden hebben we niet gevonden, maar wel een fijn kussentje voor het rijcomfort!",
+   "broke": null,
+   "fixed": null,
+   "id": "9e513bfc-29ca-4b69-a778-a9885efc5158",
+   "order_index": 16,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/9e513bfc-29ca-4b69-a778-a9885efc5158/ab9705bf840e4fdeb5e24b9141e060b8.jpg",
+     "thumb": "/media/9e513bfc-29ca-4b69-a778-a9885efc5158/thumb_ab9705bf840e4fdeb5e24b9141e060b8.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/9e513bfc-29ca-4b69-a778-a9885efc5158/b806f6b2a8ed4b24852af32775c4d213.jpg",
+     "thumb": "/media/9e513bfc-29ca-4b69-a778-a9885efc5158/thumb_b806f6b2a8ed4b24852af32775c4d213.webp",
+     "cover": true
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/9e513bfc-29ca-4b69-a778-a9885efc5158/ba72a0e5aaf44088aaae4d1afe3390ba.jpg",
+     "thumb": "/media/9e513bfc-29ca-4b69-a778-a9885efc5158/thumb_ba72a0e5aaf44088aaae4d1afe3390ba.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 14,
+   "comment_count": 1
+  },
+  {
+   "place": "Bilbao",
+   "country": "Spanje",
+   "flag": "🇪🇸",
+   "code": "ES",
+   "lat": 43.2630018,
+   "lng": -2.9350039,
+   "date": "2026-08-13",
+   "title": "Bilbao",
+   "km": null,
+   "weather_temp": 26,
+   "weather_condition": "partly",
+   "type": "stop",
+   "ferry": false,
+   "story": "Alle ogen stonden west-noord-west gericht (292 graden om precies te zijn), aanschouwend hoe de zon langzaam werd verdrukt door de maan. Toen, om drie voor half negen en zeventien seconden, zagen we voor 32 seconden de volledige zonsverduistering. Op het strand begonnen men te joelen en klappen terwijl het licht op haar zwakst was. Floris raakte in vervoering. \n\nHet derde doel bereikt! Vrienden ontmoet in Bilbao, met de speciale missie om de volledige zonsverduistering te zien op Floris zijn 30ste verjaardag. Zo speciaal dat de Trouw het een artikel waard vond zelfs (zie laatste fotos). Note to self: neem ook een niet-sarcastische groepsfoto als je verwacht dat je er één moet opsturen naar de krant. \n\nHet waren drie lekkere daagjes in Bilbao, lekker struinen langs het Guggenheim en op de rotsen klimmen bij het strand, waar een wespennest het wat spannend maakte. Spanje heeft zich voor ons ook goed op de kaart gezet: vanaf het eerste uur kregen we al gratis flesjes water van de tankstationwinkelier en allemaal leuke brommer en niet-brommer gesprekjes gehad in de eerste drie dagen. \n\nBilbao en heel Euskadi heeft een enorm goede indruk gemaakt. Zou er graag nog een keer langsgaan om langer tijd door te brengen. Maar nu wacht het volgende doel: Barcelona!",
+   "broke": null,
+   "fixed": null,
+   "id": "b62420ee-e66b-4362-8826-0688eb3e47a7",
+   "order_index": 17,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/4367e0a49a8342a391b23b3ca5bd5c14.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_4367e0a49a8342a391b23b3ca5bd5c14.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/9bc19315c3614bb1b78f58e55a49b843.mov",
+     "thumb": null,
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/5075cffc3ac4439aa21cbfec9dc79174.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_5075cffc3ac4439aa21cbfec9dc79174.webp",
+     "cover": true
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/3371492d680748bfb41790700e819b6c.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_3371492d680748bfb41790700e819b6c.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/19c06eb8e3d3447aab2c7671e6e695a1.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_19c06eb8e3d3447aab2c7671e6e695a1.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/fa23b5f7e843481f85bb6d08dbf2a53c.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_fa23b5f7e843481f85bb6d08dbf2a53c.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/6c9b9dd40a3a431f9d149eaa538e0b8c.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_6c9b9dd40a3a431f9d149eaa538e0b8c.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/da8e33ae22c946f884de5e0ef1f918f2.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_da8e33ae22c946f884de5e0ef1f918f2.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/6332de6a471c443ca4b738927a4c2eb8.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_6332de6a471c443ca4b738927a4c2eb8.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/a58a81066ea74e8a88cc48b55a865b40.mov",
+     "thumb": null,
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/ecdd369ab24a43aa87584530466263b9.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_ecdd369ab24a43aa87584530466263b9.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/34883c0c929545a0be3a41ac5776eb41.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_34883c0c929545a0be3a41ac5776eb41.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/a116c6fc51dc4670b850581a433692f0.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_a116c6fc51dc4670b850581a433692f0.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/5fb0bf026051474f93c6a310fe80a893.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_5fb0bf026051474f93c6a310fe80a893.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/0fd62f3deeb14376af45a3577337ba91.jpg",
+     "thumb": "/media/b62420ee-e66b-4362-8826-0688eb3e47a7/thumb_0fd62f3deeb14376af45a3577337ba91.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 15,
+   "comment_count": 3
+  },
+  {
+   "place": "Nuvilla",
+   "country": "Spanje",
+   "flag": "🇪🇸",
+   "code": "ES",
+   "lat": 42.7977732,
+   "lng": -2.882628,
+   "date": "2026-08-14",
+   "title": "Nuvilla",
+   "km": null,
+   "weather_temp": 30,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Kamperen op een dorre parkeerplaats, rijden over dorre wegen en uitgestrekte dorre (mooie) natuur: het thema van het Spaanse binnenland. \n\nDoor veels te laat te vetrekken uit Bilbao omdat we nog op de foto moesten met het Guggenheim, kwamen we net voor het donker aan bij de camping. Precies goed geplanned eigenlijk... Als de camping niet al COMPLETO was. Oeps.\n\nNa een uur te zoeken naar een alternatieve slaapplek (en ons budget steeds maar iets voorleggen) konden we niks vinden wat ook maar enigszins chill was qua rijden/richting. De hopeloosheid sloeg wel een beetje aan, en dat was blijkbaar ook te zien aan ons. Een lieve vrouw van de receptie en onze redder in nood gaf aan dat we wel op een parkeerplaats iets verderop mochten kamperen, waar toch verder niks gebeurd. \n\nOfficieel onze eerste wildkampeerplek onder 2.ooo meter hoogte! Door mijn nieuwe tentje hebben we ook de brommers kunnen gebruiken als verankering omdat we de haringen niet verder dan een centimeter de grond in kregen.",
+   "broke": null,
+   "fixed": null,
+   "id": "7ad4020b-1778-48fa-a696-6b39d9e9a2c5",
+   "order_index": 18,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/37c5dc3cc26b4188b548021eeb653d30.jpg",
+     "thumb": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/thumb_37c5dc3cc26b4188b548021eeb653d30.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/b21199d9482a45c5964219df82d6db98.jpg",
+     "thumb": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/thumb_b21199d9482a45c5964219df82d6db98.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/c69b667f08c143e58f9704646b341ec8.jpg",
+     "thumb": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/thumb_c69b667f08c143e58f9704646b341ec8.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/3af16eddd08e4254aa631b30090b657d.jpg",
+     "thumb": "/media/7ad4020b-1778-48fa-a696-6b39d9e9a2c5/thumb_3af16eddd08e4254aa631b30090b657d.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 12,
+   "comment_count": 1
+  },
+  {
+   "place": "Tudela",
+   "country": "Spanje",
+   "flag": "🇪🇸",
+   "code": "ES",
+   "lat": 42.078314,
+   "lng": -1.638662,
+   "date": "2026-08-15",
+   "title": "Tudela",
+   "km": null,
+   "weather_temp": 31,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Ik was heel blij toen ik wakker werd dat de brommers, die ik als tent haringen had gebruikt, me niet hadden geplet 's nachts. \n\nNa een prima nachtje op de pakeerplaats nog even doei gezegd tegen onze redder in nood en daarna vertrokken richting Tudela! Onderweg zijn we even gestopt bij een heel lokale Taverna, vol met lokale mannen. Op Stan's vraag of er ook een menu kaart was zei de barman: \"No es un restaurante.\" Nadat we blind akkoord waren gegaan met het voorstel van de barman begonnen de mannen Stan te waarschuwen dat we Callos hadden besteld, waarvan inmiddels weten dat het de maag van een dier is... Gelukkig viel het allemaal mee. We stapten met een volle buik (en een lichte buzz door het biertje en spaans anijs shotje van het huis) weer op de brommer verder naar Tudela.\n\nIn Tudela sliepen we bij een klooster/herberg op een kamer met zo'n 20 bedden. Prima te doen tot er om 6 uur een volledige night-shift crew binnenkwam waarvan er ook nog een paar hard snurkte. 🙃\n\nHet stadje zelf had een mooi oud centrumpje dat overgenomen door een zwerm ooievaars, heel vet gezicht.",
+   "broke": null,
+   "fixed": null,
+   "id": "6d32045a-53a2-4edc-aa83-272d9569f049",
+   "order_index": 19,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/4e0773b2b68b4d419fbc5e913722cb30.jpg",
+     "thumb": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/thumb_4e0773b2b68b4d419fbc5e913722cb30.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/871b1971e96c47b0a16afa9178cc0cce.jpg",
+     "thumb": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/thumb_871b1971e96c47b0a16afa9178cc0cce.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/d84690f563de492997ddde2435efe619.jpg",
+     "thumb": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/thumb_d84690f563de492997ddde2435efe619.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/7dbdaa85d1224bf496e58a37c6465652.jpg",
+     "thumb": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/thumb_7dbdaa85d1224bf496e58a37c6465652.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/3c786775b5e74e4d9a75afca16e756e0.jpg",
+     "thumb": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/thumb_3c786775b5e74e4d9a75afca16e756e0.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/124e89321b774e29951987d7cdc0bfc0.jpg",
+     "thumb": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/thumb_124e89321b774e29951987d7cdc0bfc0.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/fbc7548c781f4d98ae5dbf58ae453189.jpg",
+     "thumb": "/media/6d32045a-53a2-4edc-aa83-272d9569f049/thumb_fbc7548c781f4d98ae5dbf58ae453189.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 9,
+   "comment_count": 1
+  },
+  {
+   "place": "Panzano",
+   "country": "Spanje",
+   "flag": "🇪🇸",
+   "code": "ES",
+   "lat": 42.2458596,
+   "lng": -0.1960943,
+   "date": "2026-08-16",
+   "title": "Panzano",
+   "km": null,
+   "weather_temp": 34,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "De volgende camping onderweg naar Barcelona ligt aan de voet van Parque natural de la sierra y cañones de guara. Een groot beschermd natuurgebied met kloven van kalksteen, grotten en turquoise wateren. Op de camping porbeerde we nog tevergeefs een canyoning tour te boeken voor de volgende dag. Dan maar zelf op avontuur gaan! \n\nDe volgende ochtend eerst even wat klusjes aan de brommer doen omdat hij nog stééds een stuk langzamer is dan dkd van Stan... Vooral berg op. Bij het los halen van de gaskabel aan de carberateur lette ik even niet goed op en ejecteerd een onbekend projectiel zichzelf uit de carberateur. Dit (volgens ons book) extreem kleine clipje landde twee meter verderop in het gras en hebben we niet meer kunnen vinden. Gelukkig is Honda Honda en werkt de brommer nog net zo goed zonder 🙃 \n\nHet canyoning was een succes, inclusief kalkstenen glijbaan en exclusief lichamelijk letsel.",
+   "broke": null,
+   "fixed": null,
+   "id": "a227134c-c5ab-42bf-bd1a-aaeced34b895",
+   "order_index": 20,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/ef62ec85155c4dbb942c03927c24f208.jpg",
+     "thumb": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/thumb_ef62ec85155c4dbb942c03927c24f208.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/8c5cc6b5f3444cb0b4926acdba2eb2ab.jpg",
+     "thumb": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/thumb_8c5cc6b5f3444cb0b4926acdba2eb2ab.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/8d7eebe54e3b47449a0c895c3db240ef.jpg",
+     "thumb": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/thumb_8d7eebe54e3b47449a0c895c3db240ef.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/490fa8f868854c5ebd5bdc92dcd544f3.jpg",
+     "thumb": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/thumb_490fa8f868854c5ebd5bdc92dcd544f3.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/6b2eb306f6954167847624bcdb273fc7.jpg",
+     "thumb": "/media/a227134c-c5ab-42bf-bd1a-aaeced34b895/thumb_6b2eb306f6954167847624bcdb273fc7.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 11,
+   "comment_count": 0
+  },
+  {
+   "place": "Montserrat",
+   "country": "Spanje",
+   "flag": "🇪🇸",
+   "code": "ES",
+   "lat": 41.6067129,
+   "lng": 1.8108377,
+   "date": "2026-08-18",
+   "title": "Montserrat",
+   "km": null,
+   "weather_temp": 32,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Na iets te lang klauteren en zwemmen in de Sierra de Guara zijn we weer door gereden richting barcelona. Helaas hebben we weer het laatste uur in het donker gereden en kwamen we laat aan bij de camping. De receptie was al dicht maar we hadden een laartje gekregen met onze tent plek en konden de volgende dag betalen, prima service! \n\nDe plek zelf liet wel wat te wensen over: van de 25m2 was er ongeveer 2m2 geschikt om een tent op te zetten en het was pal naast de vuilnis. Maarja, voor een nachtje op een trekkersplek was dat prima dachten we (foreshadowing).\n\nVolgende ochtend hadden we een lekker koffietje gemaakt van bonen die we bij Gloria hadden gekocht in Bilbao. Milos in Bilbao, aanrader. \n\nVolgende stop is Montserrat, een uniek gebergte onderweg naar Barcelona waar ik al eerder een week heb geklommen met een groep vrienden. Na het inpakken van de brommers moesten we nog even uitchecken en betalen. Yikes! Onze misschien wel slechtste plek tot nu toe bleek ook de duurste te zijn: €60 voor twee kleine tentjes, twee brommers... Alles staat mooi beschreven in de Google review. \n\nDe rit naar Montserrat was prachtig, van heel ver kon je de pilaren van conglomeraat al boven de heuvels zien uitsteken. Na een nachtje in een hostel naast het klooster zijn we de volgende ochtend met het treintje omhoog gegaan. Vanaf daar kon je Barcelona al zien liggen! Met een uurtje zijn we weer naar beneden gewandeld om te beginnen aan de laatste 60 km naar Barcelona! \n\nP.S.: onderweg nog een beginnende natuurbrand van dichtbij gezien (tweede van deze reis :( ). Later op de dag was deze al onder controle gelukkig.",
+   "broke": null,
+   "fixed": null,
+   "id": "6fb789b3-cb97-47ee-9c8d-2a340495216f",
+   "order_index": 21,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/cdb80e494b9f4ee1ab5a2e32712e7d89.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_cdb80e494b9f4ee1ab5a2e32712e7d89.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/be961f61df0e427ca3ba2aa507053530.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_be961f61df0e427ca3ba2aa507053530.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/29006468f8c54563a54007f9408e6df3.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_29006468f8c54563a54007f9408e6df3.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/9c667945ad4b4bbf89c86d3d94c1d95e.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_9c667945ad4b4bbf89c86d3d94c1d95e.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/8856a51784dc444099a7444259e9e82d.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_8856a51784dc444099a7444259e9e82d.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/3ae4df661f764a068781b44df963e053.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_3ae4df661f764a068781b44df963e053.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/3553dbf1665c4046ae80d492738842b4.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_3553dbf1665c4046ae80d492738842b4.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/a234713a3d634985af84189ffcdcf521.jpg",
+     "thumb": "/media/6fb789b3-cb97-47ee-9c8d-2a340495216f/thumb_a234713a3d634985af84189ffcdcf521.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 9,
+   "comment_count": 3
+  },
+  {
+   "place": "Barcelona",
+   "country": "Spanje",
+   "flag": "🇪🇸",
+   "code": "ES",
+   "lat": 41.3825802,
+   "lng": 2.177073,
+   "date": "2026-08-20",
+   "title": "Barcelona",
+   "km": null,
+   "weather_temp": 32,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Na de Noord-Spaanse woestijn doorkruist te hebben, is Barcelona thuiskomen; bij Jitte en Vicky thuis namelijk. In de hete stad werden we warm ontvangen en heb ik een paar nachtjes op de bank overnacht. Ik kon daar heerlijk uitslapen terwijl Vicky en Jitte het huis uit slopen voor hun drukke ochtendprogramma’s. Traditiegetrouw is de hele BCN-checklist afgewerkt: balletje gooien op het strand, gezond lunchje bij honest greens, schelden in het verkeer en proberen mee te trainen met Jitte en daarbij nét niet van mn stokje gaan. Alleen de vermut en sardientjes bij La Plata misten - niet aan toegekomen en bovendien waren ze op vakantie bij het barretje. Komt volgende keer wel weer!",
+   "broke": null,
+   "fixed": null,
+   "id": "cbd03247-e060-4e4d-bc78-2e2c58e74b2d",
+   "order_index": 22,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/79561904eb42491b9ea6225c820e9a01.jpg",
+     "thumb": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/thumb_79561904eb42491b9ea6225c820e9a01.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/6b63582dc87945709b6922cb0f45ddb7.jpg",
+     "thumb": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/thumb_6b63582dc87945709b6922cb0f45ddb7.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/ca3e1da63d6541a3ba057612f00e8df1.jpg",
+     "thumb": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/thumb_ca3e1da63d6541a3ba057612f00e8df1.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/07c964f57b27409a84610db99c1f852e.jpg",
+     "thumb": "/media/cbd03247-e060-4e4d-bc78-2e2c58e74b2d/thumb_07c964f57b27409a84610db99c1f852e.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 10,
+   "comment_count": 1
+  },
+  {
+   "place": "Porto Torres Marittima",
+   "country": "Italië",
+   "flag": "🇮🇹",
+   "code": "IT",
+   "lat": 40.8379332,
+   "lng": 8.3973594,
+   "date": "2026-08-21",
+   "title": "Porto Torres Marittima",
+   "km": null,
+   "weather_temp": 28,
+   "weather_condition": "rain",
+   "type": "stop",
+   "ferry": true,
+   "story": "Op de veerpont naar Sardinië!\nDoor de nacht heen gingen van Barcelona naar Porto Torres. \nTijdens het wachten op vertrek maakten we vrienden met Francesc, die met zn Transalp door Corsica ging toeren. Net als alle andere motorrijders verklaarde hij ons voor gek om op een 50cc brommer de reis af te leggen. Desalniettemin konden we wel leuke gesprekken voeren en hebben we de hele pont reis samen doorgebracht. \nHelaas hadden we geen cabine om in te slapen en waren we aan de vliegtuig stoelen toegewezen. Dit bleek achteraf helemaal geen probleem want wij hebben natuurlijk onze hele camping uitrusting bij ons, en de matjes pasten prima tussen de stoeltjes. Tegen alle verwachtingen dus wel een lekker nachtje gehad en helemaal klaar voor wat het Italiaanse eiland ons te bieden heeft.",
+   "broke": null,
+   "fixed": null,
+   "id": "f60b93dc-0e28-44ad-9c53-6d1290940a93",
+   "order_index": 23,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/f60b93dc-0e28-44ad-9c53-6d1290940a93/3d8bac5553d34ea5911c774894b7df7b.jpg",
+     "thumb": "/media/f60b93dc-0e28-44ad-9c53-6d1290940a93/thumb_3d8bac5553d34ea5911c774894b7df7b.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/f60b93dc-0e28-44ad-9c53-6d1290940a93/908674530e0d44cc9c78983d6cd9bd8b.jpg",
+     "thumb": "/media/f60b93dc-0e28-44ad-9c53-6d1290940a93/thumb_908674530e0d44cc9c78983d6cd9bd8b.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/f60b93dc-0e28-44ad-9c53-6d1290940a93/cd35d03be4d246ecb15bdc0ea20461e8.jpg",
+     "thumb": "/media/f60b93dc-0e28-44ad-9c53-6d1290940a93/thumb_cd35d03be4d246ecb15bdc0ea20461e8.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 16,
+   "comment_count": 1
+  },
+  {
+   "place": "Nurachi",
+   "country": "Italië",
+   "flag": "🇮🇹",
+   "code": "IT",
+   "lat": 39.9733936,
+   "lng": 8.5401647,
+   "date": "2026-08-24",
+   "title": "Nurachi",
+   "km": null,
+   "weather_temp": 29,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Oeps! Even vergeten te posten, maar hier komt ie dan, vanuit de Alpen:\n\nNa de boottocht te hebben overleefd reden we door naar de westkant van Sardinië. Daar wachtten schattige dorpjes in mooie kliffen aan de zee op ons. Maar eigenlijk wachtte ik daar op het aller belangrijkste, de aankomst van Nicole <3! Na weken gemis waren we eindelijk weer herenigd en was mijn hart weer vol. In Barcelona waren we al langs de ferreteria gegaan om de benodigdheden te halen om mijn brommer om te toveren naar een twee-persoons brommer. Hoewel je de drempels iets rustiger moet nemen, en af en toe even moest duwen om de berg op te komen, kon het cubje twee personen prima aan!\n\nSardinië is echt een aanrader. We hebben de dagen gevuld met mooie strandjes, springen van- en klimmen op kliffen, en natuurlijk lekkere pasta’s en pizza’s.",
+   "broke": null,
+   "fixed": null,
+   "id": "a927f089-2753-46f5-9c52-bc87f93f821d",
+   "order_index": 24,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/60da6378aa544eb5af56e6f3f1a29841.mov",
+     "thumb": null,
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/b72a63e8f1054bb9aa6c98b1d7b68a41.jpg",
+     "thumb": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/thumb_b72a63e8f1054bb9aa6c98b1d7b68a41.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/4371c66c016548fe8153cb16fa2614d0.jpg",
+     "thumb": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/thumb_4371c66c016548fe8153cb16fa2614d0.webp",
+     "cover": true
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/8de724c71a514a25aa9fc52c17781b26.jpg",
+     "thumb": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/thumb_8de724c71a514a25aa9fc52c17781b26.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/78f3d840a56a4b0ea940c0e2e52ca57c.jpg",
+     "thumb": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/thumb_78f3d840a56a4b0ea940c0e2e52ca57c.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/76f7e5584c1d4c41b8bc0929924befc0.jpg",
+     "thumb": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/thumb_76f7e5584c1d4c41b8bc0929924befc0.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/7298bb15022e4d0a9011789583b955d2.jpg",
+     "thumb": "/media/a927f089-2753-46f5-9c52-bc87f93f821d/thumb_7298bb15022e4d0a9011789583b955d2.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 5,
+   "comment_count": 1
+  },
+  {
+   "place": "Durgali/Dorgali",
+   "country": "Italië",
+   "flag": "🇮🇹",
+   "code": "IT",
+   "lat": 40.2928022,
+   "lng": 9.588832,
+   "date": "2026-08-26",
+   "title": "Durgali/Dorgali",
+   "km": null,
+   "weather_temp": 32,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Terwijl de tortelduifjes op romantic getaway waren, ben ik op klim avontuur geweest! Met m'n gids Paolo heb ik een bergmuur van 200m beklommen. Verdeeld in 6 pitches en gaandeweg uitleg over hoe multi-pitchen werkt.\n\nOmdat we zo snel waren heb ik daarna ook op de tweede route zelf mogen voorklimmen (leiden), heel gaaf.\n\nOok nog een extra klim filmpje van eerder in de week: deep water solo aan de westkust van Sardinië.",
+   "broke": null,
+   "fixed": null,
+   "id": "ca769e80-53d8-49ba-8ffa-9d93c88f03bd",
+   "order_index": 25,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/ca769e80-53d8-49ba-8ffa-9d93c88f03bd/a596dbad23ed4c68a8824462002d0b03.jpg",
+     "thumb": "/media/ca769e80-53d8-49ba-8ffa-9d93c88f03bd/thumb_a596dbad23ed4c68a8824462002d0b03.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/ca769e80-53d8-49ba-8ffa-9d93c88f03bd/36ad8e20c5824f1fafea1e105fe40b3f.mp4",
+     "thumb": null,
+     "cover": false
+    }
+   ],
+   "honk_count": 7,
+   "comment_count": 2
+  },
+  {
+   "place": "Olbia",
+   "country": "Italië",
+   "flag": "🇮🇹",
+   "code": "IT",
+   "lat": 40.9246394,
+   "lng": 9.4983482,
+   "date": "2026-08-28",
+   "title": "Olbia",
+   "km": null,
+   "weather_temp": 32,
+   "weather_condition": "partly",
+   "type": "stop",
+   "ferry": false,
+   "story": "Als laatste tussenstop voor we weer naar het vasteland gingen, sliepen we een nachtje op de Welcome Farm (aanrader!!) in de buurt van Olbia.\n\nDe eigenaren zijn super lieve en gastvrije mensen op een prachtige heuvel met 360° uitzicht. Om er te komen hobbelden we eerst een stukje over een grindweg. Het laatste steile stukje de heuvel op raadde ze af voor gasten om zelf te proberen, zelfs met onze Cubjes. In de plaats daarvan kwam de eigenaar ons ophalen met de pick-up truck. We mochten zelfs achter in de bak!",
+   "broke": null,
+   "fixed": null,
+   "id": "c3800620-c6e4-4ded-8a63-19da23088c7e",
+   "order_index": 26,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/63edccde52924987853b34c38ff84d83.jpg",
+     "thumb": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/thumb_63edccde52924987853b34c38ff84d83.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/c469048e28c64ff69b4f17761b1ddbd3.jpg",
+     "thumb": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/thumb_c469048e28c64ff69b4f17761b1ddbd3.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/c38d4c693b2541b98429828566fb0d29.jpg",
+     "thumb": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/thumb_c38d4c693b2541b98429828566fb0d29.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "video",
+     "url": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/93f391917a444abda3bb8d6323344778.mp4",
+     "thumb": null,
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/1ae099cae22d455a9c11c42a375e0643.jpg",
+     "thumb": "/media/c3800620-c6e4-4ded-8a63-19da23088c7e/thumb_1ae099cae22d455a9c11c42a375e0643.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 7,
+   "comment_count": 0
+  },
+  {
+   "place": "Livorno",
+   "country": "Italië",
+   "flag": "🇮🇹",
+   "code": "IT",
+   "lat": 43.5507317,
+   "lng": 10.3091256,
+   "date": "2026-08-28",
+   "title": "Livorno",
+   "km": null,
+   "weather_temp": 29,
+   "weather_condition": "cloudy",
+   "type": "stop",
+   "ferry": true,
+   "story": "De boot heeft ons veilig naar het vaste land gebracht. We hadden niet veel tijd ingecalculeerd om vanaf de boot naar de camping te komen, voordat de campingpoort zou sluiten. Deze planning bleek veel te optimistisch, aangezien het uitladen van de boot op een mediterraans tempo ging, en we twee uur na aankomst pas van de boot af waren. Gelukkig konden we nog op tijd een andere gezellige camping vinden die wat dichterbij was!",
+   "broke": null,
+   "fixed": null,
+   "id": "df4fbb93-0735-41b3-a0bb-29a4c75d0f7a",
+   "order_index": 27,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/df4fbb93-0735-41b3-a0bb-29a4c75d0f7a/cbae43debbe0472eb326b57cc0a3ee4a.jpg",
+     "thumb": "/media/df4fbb93-0735-41b3-a0bb-29a4c75d0f7a/thumb_cbae43debbe0472eb326b57cc0a3ee4a.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/df4fbb93-0735-41b3-a0bb-29a4c75d0f7a/ac9b823511f4439297d3e7570cebc808.jpg",
+     "thumb": "/media/df4fbb93-0735-41b3-a0bb-29a4c75d0f7a/thumb_ac9b823511f4439297d3e7570cebc808.webp",
+     "cover": true
+    }
+   ],
+   "honk_count": 3,
+   "comment_count": 0
+  },
+  {
+   "place": "Pisa",
+   "country": "Italië",
+   "flag": "🇮🇹",
+   "code": "IT",
+   "lat": 43.7159395,
+   "lng": 10.4018624,
+   "date": "2026-08-29",
+   "title": "Pisa",
+   "km": null,
+   "weather_temp": 32,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Wie in Toscane is, gaat naar Pisa. En wie in Pisa is… houdt natuurlijk even de toren overeind. Samen met honderd andere toeristen, allemaal in dezelfde pose. \n\nAlthans, ik nam aan dat wij zo wel in de wedstrijd zouden staan, maar Jelle niet. Hij weigerde zich te conformeren aan de toeristische massa’s, en wilde zich absoluut niet verlagen tot dit dieptepunt van originaliteit. En zelfs niet eens toen ik het heel lief vroeg :(. Flauw, toch?\n\nGelukkig hadden we nog een ander plan in Pisa: de hitte ontvluchten in de bioscoop, met The Odyssey. De website was volledig Italiaans, maar Jelle vroeg het gewoon aan Google's AI-overzicht. Speeltijden, zaal, én de originele versie. Een klein wonder, in een land dat alles nasynchroniseert.\n\nMet twee grote bakken popcorn namen we plaats en begon de film met Italiaanse tekst in beeld, wat we nog afdeden als ondertiteling, tot Tom Holland zijn mond opendeed en in vloeiend Italiaans begon te praten.\n\nHet is potverdorie zomer 2026 en we kunnen nog steeds niet op ai rekenen, toch maar weer duo lingo downloaden. Bij de kassa konden ze wel lachen om onze fout en stuurden ons door naar de enige Engelstalige film die draaide: een rerelease van Terminator 2. \n\nI’ll be back, Pisa. En dan maak ik graag weer dezelfde foto.",
+   "broke": null,
+   "fixed": null,
+   "id": "52bf108f-a63a-477e-98be-4c7948b79691",
+   "order_index": 28,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/52bf108f-a63a-477e-98be-4c7948b79691/2b2585833a2c4198a52f7f3d0beedabe.jpg",
+     "thumb": "/media/52bf108f-a63a-477e-98be-4c7948b79691/thumb_2b2585833a2c4198a52f7f3d0beedabe.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/52bf108f-a63a-477e-98be-4c7948b79691/f30c3add7e9d403499d3ad78c77a5f83.jpg",
+     "thumb": "/media/52bf108f-a63a-477e-98be-4c7948b79691/thumb_f30c3add7e9d403499d3ad78c77a5f83.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/52bf108f-a63a-477e-98be-4c7948b79691/50ee86e84ebf41f8afea9f8bc2df8a5d.jpg",
+     "thumb": "/media/52bf108f-a63a-477e-98be-4c7948b79691/thumb_50ee86e84ebf41f8afea9f8bc2df8a5d.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/52bf108f-a63a-477e-98be-4c7948b79691/e6fcfc75989140adb5baa6adea84f28b.jpg",
+     "thumb": "/media/52bf108f-a63a-477e-98be-4c7948b79691/thumb_e6fcfc75989140adb5baa6adea84f28b.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/52bf108f-a63a-477e-98be-4c7948b79691/90589c801d0c4631b1d863b9223222f6.jpg",
+     "thumb": "/media/52bf108f-a63a-477e-98be-4c7948b79691/thumb_90589c801d0c4631b1d863b9223222f6.webp",
+     "cover": true
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/52bf108f-a63a-477e-98be-4c7948b79691/8b6dc8edf84c4d0db20309e40e4baabd.jpg",
+     "thumb": "/media/52bf108f-a63a-477e-98be-4c7948b79691/thumb_8b6dc8edf84c4d0db20309e40e4baabd.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 6,
+   "comment_count": 2
+  },
+  {
+   "place": "Sinalunga",
+   "country": "Italië",
+   "flag": "🇮🇹",
+   "code": "IT",
+   "lat": 43.2121236,
+   "lng": 11.7364829,
+   "date": "2026-08-30",
+   "title": "Sinalunga",
+   "km": null,
+   "weather_temp": 30,
+   "weather_condition": "sunny",
+   "type": "stop",
+   "ferry": false,
+   "story": "Eindelijk een weekje écht vakantie! \n\nNa een kort tochtje kwamen we aan bij Casa di Fiori: het nieuwe landhuis van de ouders van Felix. We hebben uiteindelijk bijna een hele week mogen verblijven in een eigen privé kamer en genieten van het gezellige dorpsplein in Sinalunga. Super bedankt Rian en Albert! <3\n\nZoals ik zei, écht vakantie. We hebben vooral geluierd en gezellig gegeten met alle gasten in Casa di Fiori (lees familie van Felix). Het was mega heet en er was nog geen zwembad… Uiteindelijk heb ik voor Eline een oplaasbad kunnen vinden om het nog een beetje vol te houden. In de avonden maakten we samen puzzels van Tex de Wit en hadden we zelfs een zelfgemaakte pubquiz!\n\nVoor mij was er wel een doel waar ik graag aan wilde werken deze week: eindelijk net zo snel kunnen rijden als Stan. Mijn laatste idee was om de ingang van de uitlaat bij de cilinder iets te verwijden. Waarom had ik dit niet al eerder gefixed? Omdat er speciaal gereedschap nodig was om dit netjes uit te boren. \n\nNa een korte zoektocht in het nabijgelegen Sinalunga vond ik daar Sinalunga Motors. Hele lieve mensen en zelf één iemand die Engels sprak en ik mocht de volgende dag terugkomen om bij hen aan de brommer te werken! \n\nHelaas was de Engels sprekende persoon er de volgende dag niet en moest ik verder met handen en voeten. Terwijl ik op mijn knieën onder de brommer lag om naar mijn gedemonteerde uitlaat te kijken, kwam de baas van de tent even vertellen dat hij de maat boor die ik nodig had niet had :( Maaaar, hij kon het wel even voor me fixen met z’n supersonische dremel (zie foto).\n\nEn het werkte! Met de iets grotere ingang kreeg ik een goeie stoot meer vermogen, eindelijk!\n\nStan heeft nog een lekker rondje gefietst door het mooie Toscaanse landschap onder de brandende zon en we hebben samen met Felix nog de hal van Casa di Fiori geschilderd. Dat laatste was zelf op mijn verjaardag! Op mijn verjaardag had Jasmijn heel lief een taart voor me gebakken en zijn we uit lekker eten gegaan. \n\nP.S.: De Oude man op de laatste foto zei dit tegen mij nadat ik aangaf dat een Piaggo Ape niet in mijn budget zat: “I soldi si rifanno è il tempo che non si può comprare\".",
+   "broke": null,
+   "fixed": null,
+   "id": "76d94037-bb01-455a-a4aa-8d454381b8af",
+   "order_index": 29,
+   "media": [
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/e605af49b4864f34b5e1712eb29a29db.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_e605af49b4864f34b5e1712eb29a29db.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/05c3fec5dc0f4522842778211299a84d.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_05c3fec5dc0f4522842778211299a84d.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/21649d6acb7040febcd399444414973e.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_21649d6acb7040febcd399444414973e.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/f50677e6df21415ab15bc11d3ba50979.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_f50677e6df21415ab15bc11d3ba50979.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/df664952241c4e27b0ab939818dfc744.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_df664952241c4e27b0ab939818dfc744.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/c5b1cf8d513340da9a230947cb41cb09.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_c5b1cf8d513340da9a230947cb41cb09.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "na",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/c580f78cd97e423887b7106da691caaf.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_c580f78cd97e423887b7106da691caaf.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "voor",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/8f1c7940c4984cb1b0259d8b280f0226.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_8f1c7940c4984cb1b0259d8b280f0226.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/64dcae3cac1a4b88b737975bbbcc2e40.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_64dcae3cac1a4b88b737975bbbcc2e40.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "Casa di fiori",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/661fa2de2d604411adbd002b430407fe.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_661fa2de2d604411adbd002b430407fe.webp",
+     "cover": false
+    },
+    {
+     "tone": "",
+     "cap": "casa di fiori!",
+     "kind": "image",
+     "url": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/ca66d831a87b421fa9dd799f5f1e97bf.jpg",
+     "thumb": "/media/76d94037-bb01-455a-a4aa-8d454381b8af/thumb_ca66d831a87b421fa9dd799f5f1e97bf.webp",
+     "cover": false
+    }
+   ],
+   "honk_count": 3,
+   "comment_count": 0
+  }
+ ],
+ "count": 30
+}

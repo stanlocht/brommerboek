@@ -10,6 +10,7 @@ import { nearestStop, stopFraction } from "./geo"
 import { BoatIcon } from "./icons"
 import { legInfo, legLabel } from "./legs"
 import { isLiveFresh, liveAgeLabel } from "./live"
+import { STATIC } from "./staticMode"
 import { C, dateLabelNL, FONT_MONO, FONT_SERIF, kmLabel } from "./theme"
 import type { TripStats } from "./trip"
 import type {
@@ -396,8 +397,9 @@ export default function MapScreen({
               pointerEvents: "auto",
             }}
           >
-            <AuthLink me={me} onLogin={onLogin} />
-            <FollowBell />
+            {/* No accounts or push in the static archive. */}
+            {!STATIC && <AuthLink me={me} onLogin={onLogin} />}
+            {!STATIC && <FollowBell />}
           </div>
         </div>
       </div>

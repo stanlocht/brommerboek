@@ -1,0 +1,61 @@
+{
+ "stop_id": "6d32045a-53a2-4edc-aa83-272d9569f049",
+ "count": 9,
+ "honked_by_me": false,
+ "honkers": [
+  {
+   "user_id": "72b600ac-103d-41d2-a919-bc619fef682f",
+   "name": "Kilian",
+   "is_mine": false,
+   "created_at": "2026-09-11T05:51:27.359446Z"
+  },
+  {
+   "user_id": "8c5eb1b9-8e67-41be-8a54-2ee29d7bc635",
+   "name": "Felix",
+   "is_mine": false,
+   "created_at": "2026-08-26T05:07:22.517403Z"
+  },
+  {
+   "user_id": "becb9a0f-39f9-4b88-b79b-5ae25d23934c",
+   "name": "Wijnie ",
+   "is_mine": false,
+   "created_at": "2026-08-25T06:05:46.751829Z"
+  },
+  {
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "name": "Martijn",
+   "is_mine": false,
+   "created_at": "2026-08-22T11:37:27.733724Z"
+  },
+  {
+   "user_id": "5b4de464-ca2a-4742-91a1-54cb945505d8",
+   "name": "Nicole Whittingslow",
+   "is_mine": false,
+   "created_at": "2026-08-22T09:33:27.857272Z"
+  },
+  {
+   "user_id": "d4f84d53-b9b7-4cc0-a657-94b1a265d27b",
+   "name": "Jojo",
+   "is_mine": false,
+   "created_at": "2026-08-22T07:06:02.412338Z"
+  },
+  {
+   "user_id": "e98b34fc-f73c-4c42-97aa-08a56169ce2c",
+   "name": "Floris",
+   "is_mine": false,
+   "created_at": "2026-08-21T15:47:35.373593Z"
+  },
+  {
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "name": "Lotte",
+   "is_mine": false,
+   "created_at": "2026-08-21T15:27:07.878252Z"
+  },
+  {
+   "user_id": "01877609-5e31-4af9-a595-4f652cacc996",
+   "name": "Nina",
+   "is_mine": false,
+   "created_at": "2026-08-21T14:26:09.809804Z"
+  }
+ ]
+}

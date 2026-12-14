@@ -1,0 +1,76 @@
+name: pages
+
+# Brommerboek is a read-only archive served as static files from GitHub
+# Pages (docs/STATIC.md). This builds the SPA with VITE_STATIC=1, drops in
+# the trip snapshot (archive/data, committed) and its media (the
+# `archive-media` release asset — too big for git), and publishes.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "frontend/**"
+      - "archive/**"
+      - "scripts/build_static_site.py"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+        working-directory: frontend
+      - name: Build (static archive mode)
+        run: bun run build
+        working-directory: frontend
+        env:
+          VITE_STATIC: "1"
+          VITE_API_URL: ""
+          VITE_RELEASE: ${{ github.sha }}
+      - name: Fetch media snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download archive-media --repo "$GITHUB_REPOSITORY" \
+            --pattern media.tar --dir "$RUNNER_TEMP"
+          mkdir -p archive
+          tar -xf "$RUNNER_TEMP/media.tar" -C archive
+          du -sh archive/media
+      - name: Assemble site
+        run: python3 scripts/build_static_site.py frontend/dist --site-url https://brommerboek.nl --cname brommerboek.nl
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: frontend/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "id": "b559bf98-d05f-4d5d-ad76-587427f91724",
+   "stop_id": "279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1",
+   "user_id": "27a68025-cf11-4acb-8fca-c5683102cd54",
+   "author_name": "Menno Ong 王孟诺",
+   "is_mine": false,
+   "body": "Rotterdam kun je meestal gewoon overslaan hoor.",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-28T09:50:41.406555Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "1bc85cbf-ba54-44be-b90c-f1774f51d54a",
+   "stop_id": "279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1",
+   "user_id": "3434d3a1-3a46-45a9-a678-448f14346984",
+   "author_name": "Stan",
+   "is_mine": false,
+   "body": "",
+   "photo": "/media/279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1/comments/50fa7c395f8c4767a18d7da2ade71afe.jpg",
+   "photo_thumb": "/media/279b0e1a-df0d-4fbc-8aa7-dcfc54289ec1/comments/thumb_50fa7c395f8c4767a18d7da2ade71afe.webp",
+   "media_kind": "image",
+   "created_at": "2026-07-28T06:59:31.665791Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 2
+}

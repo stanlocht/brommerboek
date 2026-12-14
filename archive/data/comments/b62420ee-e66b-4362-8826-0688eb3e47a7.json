@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "id": "786643ae-3eb2-49aa-ac0a-a7c6b9d9bce2",
+   "stop_id": "b62420ee-e66b-4362-8826-0688eb3e47a7",
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "author_name": "Martijn",
+   "is_mine": false,
+   "body": "Je weet aan wie je de groeten mag doen van mij he!!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-15T10:10:20.984873Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "66f51e89-988b-4b15-a06e-4cf160e61ac7",
+   "stop_id": "b62420ee-e66b-4362-8826-0688eb3e47a7",
+   "user_id": "2a636685-d899-4778-a50f-046d10b60d58",
+   "author_name": "Lasse",
+   "is_mine": false,
+   "body": "Wat is er sarcastisch aan de groepsfoto? Ik vind hem mooi!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-14T23:08:42.797229Z",
+   "honk_count": 1,
+   "honked_by_me": false
+  },
+  {
+   "id": "b697489c-93b6-4e38-9324-97cd1af541bb",
+   "stop_id": "b62420ee-e66b-4362-8826-0688eb3e47a7",
+   "user_id": "120233d2-97dd-4c44-8aaa-8a42894373ce",
+   "author_name": "Maaike Preijde",
+   "is_mine": false,
+   "body": "Wat geweldig Stan! Heel bijzonder!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-14T21:11:06.695292Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 3
+}

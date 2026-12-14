@@ -1,0 +1,61 @@
+{
+ "data": [
+  {
+   "id": "5f4159d7-36da-4573-b5fd-65b9d8bd1313",
+   "stop_id": "acf281ab-2dc9-4f5c-bee1-3d8c208213f3",
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "author_name": "Lotte",
+   "is_mine": false,
+   "body": "Toet toet",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-28T18:55:10.708551Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "bb1a4c63-fb6f-4e52-bdc6-d51c5fcd8bef",
+   "stop_id": "acf281ab-2dc9-4f5c-bee1-3d8c208213f3",
+   "user_id": "8c5eb1b9-8e67-41be-8a54-2ee29d7bc635",
+   "author_name": "Felix",
+   "is_mine": false,
+   "body": "Toeter!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-28T12:55:00.944232Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "6986432d-7142-41bd-ad8d-5aaf862e8dcf",
+   "stop_id": "acf281ab-2dc9-4f5c-bee1-3d8c208213f3",
+   "user_id": "578b8a03-b7e9-43ef-8efc-7c935ac37d9c",
+   "author_name": "Natalie",
+   "is_mine": false,
+   "body": "Lekkere frites!!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-28T12:51:12.128918Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "30773993-e6e2-4e08-b77e-d9a31da15ca7",
+   "stop_id": "acf281ab-2dc9-4f5c-bee1-3d8c208213f3",
+   "user_id": "a2b9156b-f6d2-41ac-9012-4c5d9973e30a",
+   "author_name": "Isabeau",
+   "is_mine": false,
+   "body": "Omnomnom 🍟",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-28T12:43:03.034011Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 4
+}

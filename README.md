@@ -11,6 +11,11 @@ frontend) and implements the design exported from Claude Design — see
 [`design-reference/`](./design-reference) for the original prototype, chat
 transcript and screenshots.
 
+> **Archived (Dec 2026):** brommerboek.nl is now a read-only static snapshot
+> on GitHub Pages — see [`docs/STATIC.md`](./docs/STATIC.md). The Hetzner
+> setup it ran on is kept as a reusable recipe in
+> [`docs/hosting-playbook/`](./docs/hosting-playbook/README.md).
+
 ## What's here
 
 The signature experience lives at the site root (`/`), a full-screen mobile app

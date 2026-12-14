@@ -1,0 +1,75 @@
+{
+ "data": [
+  {
+   "id": "2d23aaf2-2cea-4d0e-8063-01d8339bd02e",
+   "stop_id": "d61c5bd9-8943-4a27-9544-fc80bc9d5c1c",
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "author_name": "Martijn",
+   "is_mine": false,
+   "body": "",
+   "photo": "/media/d61c5bd9-8943-4a27-9544-fc80bc9d5c1c/comments/e30f0133fc6f411bb2ddaa24502415ab.jpg",
+   "photo_thumb": "/media/d61c5bd9-8943-4a27-9544-fc80bc9d5c1c/comments/thumb_e30f0133fc6f411bb2ddaa24502415ab.webp",
+   "media_kind": "image",
+   "created_at": "2026-07-28T14:07:37.280339Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "1b5bff24-e4c6-4e47-a0c4-7bbe876bbbf8",
+   "stop_id": "d61c5bd9-8943-4a27-9544-fc80bc9d5c1c",
+   "user_id": "a65a4583-52e5-4bd5-a7b7-4b4718fb23e7",
+   "author_name": "Gekke Gerrit",
+   "is_mine": false,
+   "body": "🏁 🛵 Yeeeheeessss!⛺ 🏁",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-27T14:30:13.973124Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "b121f02f-324a-4811-a5a4-e234391b5601",
+   "stop_id": "d61c5bd9-8943-4a27-9544-fc80bc9d5c1c",
+   "user_id": "98b03f0a-7197-49be-a967-afad981e801d",
+   "author_name": "Ana Ines Casarino",
+   "is_mine": false,
+   "body": "Buen viaje!!!!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-27T12:37:30.442026Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "935f0f03-4d6b-407a-8c08-ec37c5dab958",
+   "stop_id": "d61c5bd9-8943-4a27-9544-fc80bc9d5c1c",
+   "user_id": "578b8a03-b7e9-43ef-8efc-7c935ac37d9c",
+   "author_name": "Natalie",
+   "is_mine": false,
+   "body": "Goeie reis!❤️",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-27T10:12:01.513787Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "78e0834f-7520-4896-88fd-c4a9ce51f424",
+   "stop_id": "d61c5bd9-8943-4a27-9544-fc80bc9d5c1c",
+   "user_id": "27a68025-cf11-4acb-8fca-c5683102cd54",
+   "author_name": "Menno Ong 王孟诺",
+   "is_mine": false,
+   "body": "Zet ‘m op!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-27T05:09:17.243691Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 5
+}

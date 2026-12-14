@@ -1,0 +1,67 @@
+{
+ "stop_id": "cbd03247-e060-4e4d-bc78-2e2c58e74b2d",
+ "count": 10,
+ "honked_by_me": false,
+ "honkers": [
+  {
+   "user_id": "72b600ac-103d-41d2-a919-bc619fef682f",
+   "name": "Kilian",
+   "is_mine": false,
+   "created_at": "2026-09-11T05:50:48.513726Z"
+  },
+  {
+   "user_id": "b65d2102-b89f-4e16-8d53-58819799c5ec",
+   "name": "Juul",
+   "is_mine": false,
+   "created_at": "2026-09-07T15:40:42.616059Z"
+  },
+  {
+   "user_id": "fe771b9e-1eb8-49c4-82e3-2dc6a8b547cb",
+   "name": "Ilse",
+   "is_mine": false,
+   "created_at": "2026-08-30T17:38:33.331462Z"
+  },
+  {
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "name": "Martijn",
+   "is_mine": false,
+   "created_at": "2026-08-29T19:20:53.015236Z"
+  },
+  {
+   "user_id": "01877609-5e31-4af9-a595-4f652cacc996",
+   "name": "Nina",
+   "is_mine": false,
+   "created_at": "2026-08-29T14:12:33.943520Z"
+  },
+  {
+   "user_id": "0e1fe133-afad-4d8a-aa76-a19c2fe5a4fb",
+   "name": "Paul",
+   "is_mine": false,
+   "created_at": "2026-08-29T11:31:37.316644Z"
+  },
+  {
+   "user_id": "a2b9156b-f6d2-41ac-9012-4c5d9973e30a",
+   "name": "Isabeau",
+   "is_mine": false,
+   "created_at": "2026-08-29T06:59:46.453190Z"
+  },
+  {
+   "user_id": "a65a4583-52e5-4bd5-a7b7-4b4718fb23e7",
+   "name": "Gekke Gerrit",
+   "is_mine": false,
+   "created_at": "2026-08-29T05:42:10.939725Z"
+  },
+  {
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "name": "Lotte",
+   "is_mine": false,
+   "created_at": "2026-08-28T23:21:54.140211Z"
+  },
+  {
+   "user_id": "c366905c-8a4f-49bc-aec4-1991a837b79e",
+   "name": "Jelle",
+   "is_mine": false,
+   "created_at": "2026-08-28T21:24:45.382410Z"
+  }
+ ]
+}

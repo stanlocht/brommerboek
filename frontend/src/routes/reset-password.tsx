@@ -8,7 +8,6 @@ import {
 } from "@tanstack/react-router"
 import { useForm } from "react-hook-form"
 import { z } from "zod"
-
 import AuthScreen, {
   AuthCard,
   AuthField,
@@ -17,6 +16,7 @@ import AuthScreen, {
   authLinkStyle,
   authPrimaryBtn,
 } from "@/brommerboek/AuthScreen"
+import { STATIC } from "@/brommerboek/staticMode"
 import { LoginService } from "@/client"
 import { isLoggedIn } from "@/hooks/useAuth"
 import useCustomToast from "@/hooks/useCustomToast"
@@ -45,7 +45,8 @@ export const Route = createFileRoute("/reset-password")({
   component: ResetPassword,
   validateSearch: searchSchema,
   beforeLoad: async ({ search }) => {
-    if (isLoggedIn()) {
+    // No accounts in the static archive.
+    if (STATIC || isLoggedIn()) {
       throw redirect({ to: "/" })
     }
     if (!search.token) {

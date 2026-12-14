@@ -1,0 +1,19 @@
+{
+ "data": [
+  {
+   "id": "f261aa26-47a9-4b9d-9b93-56f5e3d31b3a",
+   "stop_id": "7ad4020b-1778-48fa-a696-6b39d9e9a2c5",
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "author_name": "Martijn",
+   "is_mine": false,
+   "body": "Mooie foto's!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-19T07:59:01.942077Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 1
+}

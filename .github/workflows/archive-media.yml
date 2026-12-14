@@ -1,0 +1,55 @@
+name: archive-media
+
+# (Re)builds the `archive-media` release asset (media.tar) that
+# pages.yml unpacks into the static site. Downloads every /media/* file the
+# committed snapshot references from SOURCE (the live site while it still
+# runs). Run it again only if media changes; once the box is decommissioned
+# the release asset IS the media archive — don't delete it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Origin to download /media from"
+        default: "https://brommerboek.nl"
+  push:
+    paths:
+      - ".github/workflows/archive-media.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: archive-media
+  cancel-in-progress: false
+
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write # create/update the release
+    steps:
+      - name: Checkout
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - name: Download media referenced by archive/data
+        env:
+          SOURCE: ${{ inputs.source || 'https://brommerboek.nl' }}
+        run: |
+          python3 scripts/export_static.py --api "$SOURCE" --media-only
+          tar -cf "$RUNNER_TEMP/media.tar" -C archive media
+          ls -la "$RUNNER_TEMP/media.tar"
+      - name: Publish release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view archive-media --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create archive-media --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" --prerelease \
+              --title "Archive media snapshot" \
+              --notes "Photos, videos and thumbnails of the static Brommerboek archive. Consumed by .github/workflows/pages.yml; see docs/STATIC.md. Not a software release — do not delete."
+          fi
+          gh release upload archive-media "$RUNNER_TEMP/media.tar" \
+            --repo "$GITHUB_REPOSITORY" --clobber

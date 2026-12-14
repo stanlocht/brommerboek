@@ -1,0 +1,97 @@
+{
+ "stop_id": "5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f",
+ "count": 15,
+ "honked_by_me": false,
+ "honkers": [
+  {
+   "user_id": "0fa61924-f1d2-4bbe-bba4-ee0b769bd2dc",
+   "name": "Bigdickjules",
+   "is_mine": false,
+   "created_at": "2026-08-03T10:36:29.311365Z"
+  },
+  {
+   "user_id": "becb9a0f-39f9-4b88-b79b-5ae25d23934c",
+   "name": "Wijnie ",
+   "is_mine": false,
+   "created_at": "2026-07-31T19:39:02.579930Z"
+  },
+  {
+   "user_id": "a2b9156b-f6d2-41ac-9012-4c5d9973e30a",
+   "name": "Isabeau",
+   "is_mine": false,
+   "created_at": "2026-07-30T12:09:45.630028Z"
+  },
+  {
+   "user_id": "2da847dc-7630-462e-9f24-6e27714e0642",
+   "name": "Floris",
+   "is_mine": false,
+   "created_at": "2026-07-30T09:55:47.685102Z"
+  },
+  {
+   "user_id": "d4f84d53-b9b7-4cc0-a657-94b1a265d27b",
+   "name": "Jojo",
+   "is_mine": false,
+   "created_at": "2026-07-30T08:37:50.545734Z"
+  },
+  {
+   "user_id": "320bd474-6570-4f29-92fb-c79245ee52ec",
+   "name": "Maeve",
+   "is_mine": false,
+   "created_at": "2026-07-30T06:56:29.570044Z"
+  },
+  {
+   "user_id": "b65d2102-b89f-4e16-8d53-58819799c5ec",
+   "name": "Juul",
+   "is_mine": false,
+   "created_at": "2026-07-29T21:13:50.694837Z"
+  },
+  {
+   "user_id": "1715b056-44c0-4e1d-941a-f9f54f97109f",
+   "name": "Lennard",
+   "is_mine": false,
+   "created_at": "2026-07-29T20:17:56.015841Z"
+  },
+  {
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "name": "Lotte",
+   "is_mine": false,
+   "created_at": "2026-07-29T19:13:48.302560Z"
+  },
+  {
+   "user_id": "e57ad2be-51cb-4480-b554-a098b0cbf84e",
+   "name": "Hemmo",
+   "is_mine": false,
+   "created_at": "2026-07-29T19:06:37.472733Z"
+  },
+  {
+   "user_id": "3710ce1a-ee24-4069-870a-2c133da1225f",
+   "name": "Eva",
+   "is_mine": false,
+   "created_at": "2026-07-29T18:59:36.196653Z"
+  },
+  {
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "name": "Martijn",
+   "is_mine": false,
+   "created_at": "2026-07-29T18:41:42.405482Z"
+  },
+  {
+   "user_id": "17cdceca-c387-40bc-9f07-25c0fb30b43a",
+   "name": "Jurgen",
+   "is_mine": false,
+   "created_at": "2026-07-29T18:26:11.569814Z"
+  },
+  {
+   "user_id": "578b8a03-b7e9-43ef-8efc-7c935ac37d9c",
+   "name": "Natalie",
+   "is_mine": false,
+   "created_at": "2026-07-29T16:14:54.097275Z"
+  },
+  {
+   "user_id": "a65a4583-52e5-4bd5-a7b7-4b4718fb23e7",
+   "name": "Gekke Gerrit",
+   "is_mine": false,
+   "created_at": "2026-07-29T15:32:29.350790Z"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "stop_id": "b62420ee-e66b-4362-8826-0688eb3e47a7",
+ "count": 15,
+ "honked_by_me": false,
+ "honkers": [
+  {
+   "user_id": "72b600ac-103d-41d2-a919-bc619fef682f",
+   "name": "Kilian",
+   "is_mine": false,
+   "created_at": "2026-09-11T05:51:45.400248Z"
+  },
+  {
+   "user_id": "ffd0eea5-6525-4eb4-afea-0284d977b175",
+   "name": "Jelle Schmidt",
+   "is_mine": false,
+   "created_at": "2026-08-21T09:37:45.971672Z"
+  },
+  {
+   "user_id": "5b4de464-ca2a-4742-91a1-54cb945505d8",
+   "name": "Nicole Whittingslow",
+   "is_mine": false,
+   "created_at": "2026-08-18T08:18:28.689667Z"
+  },
+  {
+   "user_id": "becb9a0f-39f9-4b88-b79b-5ae25d23934c",
+   "name": "Wijnie ",
+   "is_mine": false,
+   "created_at": "2026-08-16T20:58:44.187224Z"
+  },
+  {
+   "user_id": "fe771b9e-1eb8-49c4-82e3-2dc6a8b547cb",
+   "name": "Ilse",
+   "is_mine": false,
+   "created_at": "2026-08-16T12:35:16.587280Z"
+  },
+  {
+   "user_id": "578b8a03-b7e9-43ef-8efc-7c935ac37d9c",
+   "name": "Natalie",
+   "is_mine": false,
+   "created_at": "2026-08-16T07:02:53.009949Z"
+  },
+  {
+   "user_id": "0c6cddad-ac5b-43a3-9c58-69c20e6907aa",
+   "name": "Anneke te Marvelde - Majoor",
+   "is_mine": false,
+   "created_at": "2026-08-15T14:58:14.817864Z"
+  },
+  {
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "name": "Martijn",
+   "is_mine": false,
+   "created_at": "2026-08-15T10:09:21.805698Z"
+  },
+  {
+   "user_id": "6c49ebe7-0389-4cda-b708-e911cacb3de8",
+   "name": "Paulien te Marvelde",
+   "is_mine": false,
+   "created_at": "2026-08-15T09:44:17.975269Z"
+  },
+  {
+   "user_id": "01877609-5e31-4af9-a595-4f652cacc996",
+   "name": "Nina",
+   "is_mine": false,
+   "created_at": "2026-08-15T07:34:25.192852Z"
+  },
+  {
+   "user_id": "aa8df77c-bcc8-4b15-be87-0683c8f029f7",
+   "name": "Paul Schmidt",
+   "is_mine": false,
+   "created_at": "2026-08-15T06:04:54.148845Z"
+  },
+  {
+   "user_id": "a65a4583-52e5-4bd5-a7b7-4b4718fb23e7",
+   "name": "Gekke Gerrit",
+   "is_mine": false,
+   "created_at": "2026-08-15T05:44:57.071490Z"
+  },
+  {
+   "user_id": "2a636685-d899-4778-a50f-046d10b60d58",
+   "name": "Lasse",
+   "is_mine": false,
+   "created_at": "2026-08-15T03:49:40.355540Z"
+  },
+  {
+   "user_id": "8c5eb1b9-8e67-41be-8a54-2ee29d7bc635",
+   "name": "Felix",
+   "is_mine": false,
+   "created_at": "2026-08-15T00:21:07.147825Z"
+  },
+  {
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "name": "Lotte",
+   "is_mine": false,
+   "created_at": "2026-08-14T21:30:06.528861Z"
+  }
+ ]
+}

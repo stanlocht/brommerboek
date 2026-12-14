@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "lat": 52.3730796,
+   "lng": 4.8924534,
+   "label": "Amsterdam",
+   "kind": "finish"
+  },
+  {
+   "lat": 52.3676,
+   "lng": 4.9041,
+   "label": "Amsterdam",
+   "kind": "start"
+  }
+ ],
+ "count": 2
+}

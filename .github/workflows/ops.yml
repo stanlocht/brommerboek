@@ -54,6 +54,7 @@ on:
           - env-set
           - env-set-secret
           - env-unset
+          - decommission
       service:
         description: "Service (for restart / logs)"
         type: choice
@@ -102,7 +103,7 @@ jobs:
           set -eu
           die() { echo "::error::$1"; exit 1; }
           case "$ACTION" in
-            rollback|alembic-downgrade|preview-teardown|env-set|env-set-secret|env-unset)
+            rollback|alembic-downgrade|preview-teardown|env-set|env-set-secret|env-unset|decommission)
               [ "$CONFIRM" = "true" ] || die "'$ACTION' is destructive — re-run with 'confirm' checked" ;;
           esac
           case "$ACTION" in
@@ -367,6 +368,40 @@ jobs:
                 if [ "$SERVICE" = "backend" ]; then wait_healthy; fi
                 echo
                 echo "NOTE: refresh your off-box copy of the production .env (RUNBOOK section 1)."
+                ;;
+
+              decommission)
+                # Brommerboek moved to GitHub Pages (docs/STATIC.md). Free the
+                # box for other projects WITHOUT destroying anything that
+                # can't be rebuilt: final backup first, production volumes
+                # (pgdata, caddy certs) and ~/brommerboek/media stay on disk,
+                # so `$DC up -d` brings the old stack straight back.
+                say "final backup (pg_dump + media -> rclone)"
+                ./backup.sh
+                say "tearing down every PR preview stack (throwaway dbs)"
+                for d in previews/pr-*; do
+                  [ -d "$d" ] || continue
+                  PR="$(basename "$d")"
+                  echo "-- $PR"
+                  if [ -f docker-compose.preview.yml ] && [ -f "$d/.env" ]; then
+                    docker compose -p "$PR" -f docker-compose.preview.yml \
+                      --env-file "$d/.env" down -v --remove-orphans || true
+                  fi
+                  docker ps -aq --filter "label=com.docker.compose.project=$PR" | xargs -r docker rm -f
+                  docker volume ls -q --filter "label=com.docker.compose.project=$PR" | xargs -r docker volume rm || true
+                  rm -f "caddy-previews/$PR.caddy"; rm -rf "$d"
+                done
+                say "stopping the production stack (volumes kept)"
+                # `stop`, not `down`: containers + volumes stay; restart
+                # policy unless-stopped keeps them stopped across reboots.
+                $DC stop
+                say "pruning images no container uses"
+                docker image prune -af
+                say "what is left"
+                $DC ps -a
+                docker system df
+                free -h
+                df -h /
                 ;;
 
               *)
