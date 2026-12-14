@@ -6,7 +6,6 @@ import {
 } from "@tanstack/react-router"
 import { useForm } from "react-hook-form"
 import { z } from "zod"
-
 import AuthScreen, {
   AuthCard,
   AuthField,
@@ -15,6 +14,7 @@ import AuthScreen, {
   authLinkStyle,
   authPrimaryBtn,
 } from "@/brommerboek/AuthScreen"
+import { STATIC } from "@/brommerboek/staticMode"
 import { FONT_MONO } from "@/brommerboek/theme"
 import type { Body_login_login_access_token as AccessToken } from "@/client"
 import useAuth, { isLoggedIn } from "@/hooks/useAuth"
@@ -32,7 +32,8 @@ type FormData = z.infer<typeof formSchema>
 export const Route = createFileRoute("/login")({
   component: Login,
   beforeLoad: async () => {
-    if (isLoggedIn()) {
+    // No accounts in the static archive.
+    if (STATIC || isLoggedIn()) {
       throw redirect({
         to: "/",
       })

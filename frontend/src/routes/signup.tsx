@@ -15,6 +15,7 @@ import AuthScreen, {
   authLinkStyle,
   authPrimaryBtn,
 } from "@/brommerboek/AuthScreen"
+import { STATIC } from "@/brommerboek/staticMode"
 import { C, FONT_MONO } from "@/brommerboek/theme"
 import { UsersService } from "@/client"
 import useAuth, { isLoggedIn } from "@/hooks/useAuth"
@@ -40,7 +41,8 @@ type FormData = z.infer<typeof formSchema>
 export const Route = createFileRoute("/signup")({
   component: SignUp,
   beforeLoad: async () => {
-    if (isLoggedIn()) {
+    // No accounts in the static archive.
+    if (STATIC || isLoggedIn()) {
       throw redirect({
         to: "/",
       })

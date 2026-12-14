@@ -1,0 +1,19 @@
+{
+ "data": [
+  {
+   "id": "1c924c5f-5d9d-4f95-b3b9-c821083605e5",
+   "stop_id": "744c76c6-43ea-495b-8ae9-e3b7c4f20fec",
+   "user_id": "3434d3a1-3a46-45a9-a678-448f14346984",
+   "author_name": "Stan",
+   "is_mine": false,
+   "body": "P.S. we lopen wat achter met de posts! Maar er wordt aan gewerkt!!!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-12T14:18:56.365458Z",
+   "honk_count": 4,
+   "honked_by_me": false
+  }
+ ],
+ "count": 1
+}

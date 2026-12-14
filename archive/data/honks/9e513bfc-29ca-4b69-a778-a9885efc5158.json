@@ -1,0 +1,91 @@
+{
+ "stop_id": "9e513bfc-29ca-4b69-a778-a9885efc5158",
+ "count": 14,
+ "honked_by_me": false,
+ "honkers": [
+  {
+   "user_id": "72b600ac-103d-41d2-a919-bc619fef682f",
+   "name": "Kilian",
+   "is_mine": false,
+   "created_at": "2026-09-11T05:51:54.005060Z"
+  },
+  {
+   "user_id": "5b4de464-ca2a-4742-91a1-54cb945505d8",
+   "name": "Nicole Whittingslow",
+   "is_mine": false,
+   "created_at": "2026-08-18T08:17:18.970657Z"
+  },
+  {
+   "user_id": "becb9a0f-39f9-4b88-b79b-5ae25d23934c",
+   "name": "Wijnie ",
+   "is_mine": false,
+   "created_at": "2026-08-16T20:57:21.069236Z"
+  },
+  {
+   "user_id": "0e1fe133-afad-4d8a-aa76-a19c2fe5a4fb",
+   "name": "Paul",
+   "is_mine": false,
+   "created_at": "2026-08-16T20:02:07.562519Z"
+  },
+  {
+   "user_id": "8c5eb1b9-8e67-41be-8a54-2ee29d7bc635",
+   "name": "Felix",
+   "is_mine": false,
+   "created_at": "2026-08-15T00:21:39.812026Z"
+  },
+  {
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "name": "Martijn",
+   "is_mine": false,
+   "created_at": "2026-08-14T20:25:30.143126Z"
+  },
+  {
+   "user_id": "0fa61924-f1d2-4bbe-bba4-ee0b769bd2dc",
+   "name": "Bigdickjules",
+   "is_mine": false,
+   "created_at": "2026-08-14T16:19:18.455154Z"
+  },
+  {
+   "user_id": "17cdceca-c387-40bc-9f07-25c0fb30b43a",
+   "name": "Jurgen",
+   "is_mine": false,
+   "created_at": "2026-08-14T07:17:27.538554Z"
+  },
+  {
+   "user_id": "b65d2102-b89f-4e16-8d53-58819799c5ec",
+   "name": "Juul",
+   "is_mine": false,
+   "created_at": "2026-08-14T06:58:20.264702Z"
+  },
+  {
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "name": "Lotte",
+   "is_mine": false,
+   "created_at": "2026-08-14T06:57:55.586083Z"
+  },
+  {
+   "user_id": "fe771b9e-1eb8-49c4-82e3-2dc6a8b547cb",
+   "name": "Ilse",
+   "is_mine": false,
+   "created_at": "2026-08-14T06:44:07.998241Z"
+  },
+  {
+   "user_id": "a65a4583-52e5-4bd5-a7b7-4b4718fb23e7",
+   "name": "Gekke Gerrit",
+   "is_mine": false,
+   "created_at": "2026-08-14T06:41:33.601176Z"
+  },
+  {
+   "user_id": "d4f84d53-b9b7-4cc0-a657-94b1a265d27b",
+   "name": "Jojo",
+   "is_mine": false,
+   "created_at": "2026-08-13T22:23:37.211931Z"
+  },
+  {
+   "user_id": "e98b34fc-f73c-4c42-97aa-08a56169ce2c",
+   "name": "Floris",
+   "is_mine": false,
+   "created_at": "2026-08-13T22:22:17.545794Z"
+  }
+ ]
+}

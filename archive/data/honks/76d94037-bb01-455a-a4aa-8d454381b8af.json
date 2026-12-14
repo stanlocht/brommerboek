@@ -1,0 +1,25 @@
+{
+ "stop_id": "76d94037-bb01-455a-a4aa-8d454381b8af",
+ "count": 3,
+ "honked_by_me": false,
+ "honkers": [
+  {
+   "user_id": "578b8a03-b7e9-43ef-8efc-7c935ac37d9c",
+   "name": "Natalie",
+   "is_mine": false,
+   "created_at": "2026-11-07T05:36:23.231816Z"
+  },
+  {
+   "user_id": "3434d3a1-3a46-45a9-a678-448f14346984",
+   "name": "Stan",
+   "is_mine": false,
+   "created_at": "2026-11-04T15:49:44.331935Z"
+  },
+  {
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "name": "Lotte",
+   "is_mine": false,
+   "created_at": "2026-11-04T15:48:55.351600Z"
+  }
+ ]
+}

@@ -1,5 +1,12 @@
 # Brommerboek production runbook
 
+> **Historical.** Since Dec 2026 the site is static on GitHub Pages
+> ([`STATIC.md`](./STATIC.md)); the stack below was stopped with
+> `ops → decommission` (volumes and media kept on the box). `deploy.yml`,
+> `preview.yml` and `error-triage.yml` now live in
+> [`hosting-playbook/templates/`](./hosting-playbook/templates) for reuse;
+> `ops.yml` still works against the box.
+
 Operational reference for the production deployment. Commands assume you are
 SSH'd into the box as `deploy` with the app at `~/brommerboek`.
 

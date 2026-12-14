@@ -17,3 +17,4 @@ node_modules/
 # Dedicated CI SSH key (private half in a GitHub secret; never committed).
 deploy_ci
 deploy_ci.pub
+archive/media/

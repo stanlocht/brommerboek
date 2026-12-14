@@ -7,7 +7,6 @@ import {
 } from "@tanstack/react-router"
 import { useForm } from "react-hook-form"
 import { z } from "zod"
-
 import AuthScreen, {
   AuthCard,
   AuthField,
@@ -17,6 +16,7 @@ import AuthScreen, {
   authLinkStyle,
   authPrimaryBtn,
 } from "@/brommerboek/AuthScreen"
+import { STATIC } from "@/brommerboek/staticMode"
 import { C } from "@/brommerboek/theme"
 import { LoginService } from "@/client"
 import { isLoggedIn } from "@/hooks/useAuth"
@@ -32,7 +32,8 @@ type FormData = z.infer<typeof formSchema>
 export const Route = createFileRoute("/recover-password")({
   component: RecoverPassword,
   beforeLoad: async () => {
-    if (isLoggedIn()) {
+    // No accounts in the static archive.
+    if (STATIC || isLoggedIn()) {
       throw redirect({
         to: "/",
       })

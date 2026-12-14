@@ -1,0 +1,19 @@
+{
+ "data": [
+  {
+   "id": "d80dcc1b-efcd-425f-9a85-5863a6717848",
+   "stop_id": "9e513bfc-29ca-4b69-a778-a9885efc5158",
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "author_name": "Martijn",
+   "is_mine": false,
+   "body": "Blijf schrijven! Erg leuk!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-14T20:25:57.203424Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 1
+}

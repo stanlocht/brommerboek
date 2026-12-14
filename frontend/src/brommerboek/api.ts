@@ -1,6 +1,7 @@
 // Thin typed client for the public Brommerboek stops API. Kept separate from
 // the generated auth client so it needs no live backend at build time.
 
+import { BASE_PATH, dataUrl, STATIC } from "./staticMode"
 import type { TripStats } from "./trip"
 import type {
   LegTrackData,
@@ -18,23 +19,33 @@ import type {
 } from "./types"
 
 const BASE = (import.meta.env.VITE_API_URL ?? "").replace(/\/$/, "")
-const STOPS_URL = `${BASE}/api/v1/stops/`
-const STATS_URL = `${BASE}/api/v1/stops/stats`
+const STOPS_URL = STATIC ? dataUrl("stops.json") : `${BASE}/api/v1/stops/`
+const STATS_URL = STATIC ? dataUrl("stats.json") : `${BASE}/api/v1/stops/stats`
 const stopUrl = (id: string) => `${BASE}/api/v1/stops/${id}`
 const mediaUrl = (id: string) => `${BASE}/api/v1/stops/${id}/media`
 const mediaIndexUrl = (id: string, i: number) =>
   `${BASE}/api/v1/stops/${id}/media/${i}`
-const honksUrl = (id: string) => `${BASE}/api/v1/stops/${id}/honks`
-const commentsUrl = (id: string) => `${BASE}/api/v1/stops/${id}/comments`
+const honksUrl = (id: string) =>
+  STATIC ? dataUrl(`honks/${id}.json`) : `${BASE}/api/v1/stops/${id}/honks`
+const commentsUrl = (id: string) =>
+  STATIC
+    ? dataUrl(`comments/${id}.json`)
+    : `${BASE}/api/v1/stops/${id}/comments`
 const commentUrl = (id: string) => `${BASE}/api/v1/comments/${id}`
 const commentHonksUrl = (id: string) => `${BASE}/api/v1/comments/${id}/honks`
-const MAP_FLAGS_URL = `${BASE}/api/v1/map-flags/`
+const MAP_FLAGS_URL = STATIC
+  ? dataUrl("map-flags.json")
+  : `${BASE}/api/v1/map-flags/`
 const mapFlagUrl = (kind: MapFlagKind) => `${BASE}/api/v1/map-flags/${kind}`
-const TRIP_URL = `${BASE}/api/v1/trip/`
+const TRIP_URL = STATIC ? dataUrl("trip.json") : `${BASE}/api/v1/trip/`
 const LIVE_LOCATION_URL = `${BASE}/api/v1/location/live`
 const LIVE_TRAIL_URL = `${BASE}/api/v1/location/trail`
-const RIDDEN_URL = `${BASE}/api/v1/location/ridden`
-const LEG_TRACKS_URL = `${BASE}/api/v1/location/tracks`
+const RIDDEN_URL = STATIC
+  ? dataUrl("ridden.json")
+  : `${BASE}/api/v1/location/ridden`
+const LEG_TRACKS_URL = STATIC
+  ? dataUrl("tracks.json")
+  : `${BASE}/api/v1/location/tracks`
 const PUSH_PUBLIC_KEY_URL = `${BASE}/api/v1/push/public-key`
 const PUSH_SUBSCRIBE_URL = `${BASE}/api/v1/push/subscribe`
 const WEATHER_SUGGEST_URL = `${BASE}/api/v1/weather/suggest`
@@ -69,6 +80,8 @@ export interface HonkState {
 export function mediaSrc(url: string | null | undefined): string | undefined {
   if (!url) return undefined
   if (/^(https?|blob|data):/.test(url)) return url
+  // The archive ships /media/* next to index.html, under Vite's base.
+  if (STATIC) return `${BASE_PATH}${url.replace(/^\//, "")}`
   return `${BASE}${url}`
 }
 
@@ -109,6 +122,7 @@ export async function suggestWeather(
 // "nothing to show" case — tracker not configured (404), Traccar unreachable
 // (503), network failure — so callers just hide the live marker.
 export async function fetchLiveLocation(): Promise<LiveLocation | null> {
+  if (STATIC) return null
   try {
     const res = await fetch(LIVE_LOCATION_URL)
     if (!res.ok) return null
@@ -121,6 +135,7 @@ export async function fetchLiveLocation(): Promise<LiveLocation | null> {
 // Recent GPS breadcrumbs (last week, decimated server-side). Same null-on-
 // anything contract as fetchLiveLocation: no trail just means no trail drawn.
 export async function fetchLiveTrail(): Promise<LiveTrailPoint[] | null> {
+  if (STATIC) return null
   try {
     const res = await fetch(LIVE_TRAIL_URL)
     if (!res.ok) return null

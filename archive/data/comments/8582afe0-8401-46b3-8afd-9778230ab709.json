@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "id": "ce9f578f-e44f-4b03-b060-138c3c6d28c9",
+   "stop_id": "8582afe0-8401-46b3-8afd-9778230ab709",
+   "user_id": "578b8a03-b7e9-43ef-8efc-7c935ac37d9c",
+   "author_name": "Natalie",
+   "is_mine": false,
+   "body": "Prachtig! 😘",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-13T18:36:52.282115Z",
+   "honk_count": 1,
+   "honked_by_me": false
+  },
+  {
+   "id": "ca4693d8-6259-40a0-bfaa-4f19d90da974",
+   "stop_id": "8582afe0-8401-46b3-8afd-9778230ab709",
+   "user_id": "a65a4583-52e5-4bd5-a7b7-4b4718fb23e7",
+   "author_name": "Gekke Gerrit",
+   "is_mine": false,
+   "body": "Awesome!! 😍",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-13T12:40:34.328753Z",
+   "honk_count": 1,
+   "honked_by_me": false
+  },
+  {
+   "id": "bc81d64d-4d4e-4a72-a89c-75cdd53d5c29",
+   "stop_id": "8582afe0-8401-46b3-8afd-9778230ab709",
+   "user_id": "17cdceca-c387-40bc-9f07-25c0fb30b43a",
+   "author_name": "Jurgen",
+   "is_mine": false,
+   "body": "Klinkt heel nice! ⛰️",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-12T18:19:08.875138Z",
+   "honk_count": 1,
+   "honked_by_me": false
+  }
+ ],
+ "count": 3
+}

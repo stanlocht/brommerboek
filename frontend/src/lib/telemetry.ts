@@ -41,6 +41,8 @@ export function reportError(error: unknown, context = ""): void {
   try {
     // Dev servers log to the console; only real builds phone home.
     if (!import.meta.env.PROD) return
+    // The static archive has no backend to report to.
+    if (import.meta.env.VITE_STATIC === "1") return
     if (suppressed) return
     const { message, stack } = describe(error)
     const prefixed = context ? `[${context}] ${message}` : message

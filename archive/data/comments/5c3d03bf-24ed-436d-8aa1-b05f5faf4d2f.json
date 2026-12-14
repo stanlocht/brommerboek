@@ -1,0 +1,61 @@
+{
+ "data": [
+  {
+   "id": "bbcef1ff-4402-4b17-8bff-10357336a780",
+   "stop_id": "5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f",
+   "user_id": "1715b056-44c0-4e1d-941a-f9f54f97109f",
+   "author_name": "Lennard",
+   "is_mine": false,
+   "body": "Langer dat haar Jelle! Toeterrrr",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-29T20:18:33.711300Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "7b09c023-1fb4-4387-bd6e-c5fe9504cd26",
+   "stop_id": "5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f",
+   "user_id": "3710ce1a-ee24-4069-870a-2c133da1225f",
+   "author_name": "Eva",
+   "is_mine": false,
+   "body": "Zo leuk jullie spontaan te treffen! Heel veel succes en plezier op jullie trip! Ik ga jullie volgen! 😍🛵🙏🏻☀️",
+   "photo": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/comments/32b9c96d1cf94a5889a76dec8cfc1129.jpg",
+   "photo_thumb": "/media/5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f/comments/thumb_32b9c96d1cf94a5889a76dec8cfc1129.webp",
+   "media_kind": "image",
+   "created_at": "2026-07-29T19:03:24.359109Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "40631ffd-af80-431f-93c0-9a178c7d7dc9",
+   "stop_id": "5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f",
+   "user_id": "578b8a03-b7e9-43ef-8efc-7c935ac37d9c",
+   "author_name": "Natalie",
+   "is_mine": false,
+   "body": "Wat leuk😘",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-29T16:15:16.357929Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  },
+  {
+   "id": "b52c96bf-aa2a-4691-9c34-b29456174eb4",
+   "stop_id": "5c3d03bf-24ed-436d-8aa1-b05f5faf4d2f",
+   "user_id": "a65a4583-52e5-4bd5-a7b7-4b4718fb23e7",
+   "author_name": "Gekke Gerrit",
+   "is_mine": false,
+   "body": "Waanzin",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-29T15:32:35.170560Z",
+   "honk_count": 0,
+   "honked_by_me": false
+  }
+ ],
+ "count": 4
+}

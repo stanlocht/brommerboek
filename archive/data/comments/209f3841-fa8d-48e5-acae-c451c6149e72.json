@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "id": "939262b5-2672-43a5-8446-b8eca7acdd9d",
+   "stop_id": "209f3841-fa8d-48e5-acae-c451c6149e72",
+   "user_id": "27a68025-cf11-4acb-8fca-c5683102cd54",
+   "author_name": "Menno Ong 王孟诺",
+   "is_mine": false,
+   "body": "Wat zijn jullie al ver!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-08-01T20:02:46.228229Z",
+   "honk_count": 1,
+   "honked_by_me": false
+  },
+  {
+   "id": "e0f9074e-0bff-4d1f-a13f-e68eacfe7595",
+   "stop_id": "209f3841-fa8d-48e5-acae-c451c6149e72",
+   "user_id": "de8d5d3a-5a7f-406c-9dc2-7b8a01bd3898",
+   "author_name": "Martijn",
+   "is_mine": false,
+   "body": "Julie fixen alles!!",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-31T18:16:17.954517Z",
+   "honk_count": 1,
+   "honked_by_me": false
+  },
+  {
+   "id": "a5e0a9d4-aa10-4d51-80b1-1c243acc420c",
+   "stop_id": "209f3841-fa8d-48e5-acae-c451c6149e72",
+   "user_id": "da339131-550f-4691-8d49-e0813bfd3d9a",
+   "author_name": "Lotte",
+   "is_mine": false,
+   "body": "Dat schept een band",
+   "photo": null,
+   "photo_thumb": null,
+   "media_kind": "image",
+   "created_at": "2026-07-30T21:05:45.551741Z",
+   "honk_count": 4,
+   "honked_by_me": false
+  }
+ ],
+ "count": 3
+}

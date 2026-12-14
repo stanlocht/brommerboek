@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query"
 import { redirect, useNavigate } from "@tanstack/react-router"
-
+import { STATIC } from "@/brommerboek/staticMode"
 import {
   type Body_login_login_access_token as AccessToken,
   ApiError,
@@ -12,7 +12,10 @@ import {
 import { handleError } from "@/utils"
 import useCustomToast from "./useCustomToast"
 
+// The static archive has no backend to log in to: everyone is a visitor, so
+// every edit / reaction affordance gated on this stays hidden.
 const isLoggedIn = () => {
+  if (STATIC) return false
   return localStorage.getItem("access_token") !== null
 }
 
@@ -25,6 +28,7 @@ const isLoggedIn = () => {
 // on this endpoint neither can mean "not an admin", since it only requires a
 // valid user.
 const requireSuperuser = async () => {
+  if (STATIC) throw redirect({ to: "/" })
   if (!isLoggedIn()) throw redirect({ to: "/login" })
   let user: UserPublic
   try {
