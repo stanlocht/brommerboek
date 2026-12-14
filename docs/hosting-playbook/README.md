@@ -74,6 +74,11 @@ What made it pleasant, and is worth keeping:
 - The 4 GB box ran out of headroom with production plus 3 previews (about
   3 GB used, no swap). Add 2 GB of swap on day one (commands in
   [`../RUNBOOK.md`](../RUNBOOK.md) §7), and keep `MAX_PREVIEWS` low.
+- **Check that backups run.** Brommerboek's nightly `backup.sh` cron was
+  documented but never ran: the rclone remote was never configured, and the
+  only backup on the box was from the first day. Check with
+  `ops → backup-list` once the app is live, and put a restore drill on the
+  checklist.
 - iOS Web Push only works from a home-screen web app (iOS 16.4+).
 
 ## Sharing the box between apps (do this for Charla)
